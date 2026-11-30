@@ -69,6 +69,7 @@ const state = {
   registered: new Set(), // bereits ins Verzeichnis eingetragene Gruppen
   teamConfirmed: false, // true, sobald Firestore erfolgreich geliefert hat
   config: null, // aktuell offener Zusammenstellen-Dialog
+  prefs: null, // Ansicht: { theme, transparency, glassOff, at }
 };
 
 /* ---------------- Hinweis auf Neuerungen ---------------- */
@@ -78,7 +79,7 @@ const state = {
  * eine neue Kennung zu vergeben und den Text in index.html zu tauschen –
  * dann sehen alle den Hinweis genau einmal erneut.
  */
-const NEWS_ID = '2026-11-bestellt-abholzeit';
+const NEWS_ID = '2026-11-glas-hell-dunkel';
 const NEWS_KEY = 'losteria.newsSeen';
 
 function newsAlreadySeen() {
@@ -626,6 +627,12 @@ async function loadMenuData() {
 }
 
 async function boot() {
+  // Ansicht sofort aus dem Gerät übernehmen (der <head> hat sie schon
+  // gesetzt, hier kommt der Zustand für die Bedienelemente dazu)
+  state.prefs = normPrefs(readLocalPrefs());
+  applyPrefs();
+  watchChrome();
+
   let result;
   try {
     result = await loadMenuData();
@@ -709,6 +716,7 @@ async function boot() {
     });
     if (state.groupId) applyGroupMeta(state.groupId);
     loadFavorites();
+    loadPrefs();
     maybeShowNews();
     if (!state.userName && document.getElementById('group-gate').hidden) {
       openNameGate();
@@ -914,6 +922,209 @@ function closeAccount() {
 function toggleAccount() {
   if (accountOffen()) closeAccount();
   else openAccount();
+}
+
+/* ---------------- Ansicht: Hell/Dunkel und Transparenz ---------------- */
+
+const PREFS_KEY = 'losteria-ansicht'; // auch im <head> von index.html gelesen
+const PREFS_DEFAULT_T = 40; // Voreinstellung des Reglers in Prozent
+
+function prefsDefault() {
+  return {
+    theme: 'light',
+    transparency: PREFS_DEFAULT_T,
+    // Wer am Gerät "Transparenz reduzieren" eingestellt hat, startet deckend
+    glassOff:
+      !!window.matchMedia &&
+      window.matchMedia('(prefers-reduced-transparency: reduce)').matches,
+    at: 0, // Zeitpunkt der letzten eigenen Änderung; 0 = nie angefasst
+  };
+}
+
+/** Bringt gespeicherte Werte in eine sichere Form (alte/kaputte Einträge). */
+function normPrefs(p) {
+  const d = prefsDefault();
+  const src = p && typeof p === 'object' ? p : {};
+  const roh = Number(src.transparency);
+  return {
+    theme: src.theme === 'dark' ? 'dark' : 'light',
+    transparency: Number.isFinite(roh)
+      ? Math.max(0, Math.min(100, Math.round(roh / 5) * 5))
+      : d.transparency,
+    glassOff: typeof src.glassOff === 'boolean' ? src.glassOff : d.glassOff,
+    at: Number(src.at) || 0,
+  };
+}
+
+function readLocalPrefs() {
+  try {
+    return JSON.parse(localStorage.getItem(PREFS_KEY) || 'null');
+  } catch {
+    return null;
+  }
+}
+
+/** Merkt die Ansicht auf dem Gerät – samt Namen, dem sie gehört. */
+function writeLocalPrefs() {
+  try {
+    const owner = state.userName ? favKeyFor(state.userName) : '';
+    localStorage.setItem(PREFS_KEY, JSON.stringify({ ...state.prefs, owner }));
+  } catch {
+    /* egal – dann gilt die Ansicht eben nur für diese Sitzung */
+  }
+}
+
+/** Setzt die Ansicht auf der Seite um, ohne zu speichern. */
+function applyPrefs() {
+  const p = state.prefs;
+  const h = document.documentElement;
+  const t = p.glassOff ? 0 : p.transparency;
+  if (p.theme === 'dark') h.setAttribute('data-theme', 'dark');
+  else h.removeAttribute('data-theme');
+  h.style.setProperty('--glass-t', String(t / 100));
+  // Ganz ohne Transparenz fällt auch die Unschärfe weg – spart Rechenzeit
+  if (t === 0) h.setAttribute('data-glass', 'off');
+  else h.removeAttribute('data-glass');
+  renderPrefsUI();
+}
+
+function renderPrefsUI() {
+  const p = state.prefs;
+  if (!p) return;
+  for (const b of document.querySelectorAll('.seg-opt')) {
+    b.setAttribute('aria-checked', String(b.dataset.themeChoice === p.theme));
+  }
+  const range = document.getElementById('glass-range');
+  if (range) {
+    range.value = String(p.transparency);
+    range.disabled = p.glassOff;
+    range.style.setProperty('--fill', p.transparency + '%');
+  }
+  const wert = document.getElementById('glass-value');
+  if (wert) wert.textContent = p.glassOff ? 'aus' : p.transparency + ' %';
+  const aus = document.getElementById('glass-off');
+  if (aus) aus.checked = p.glassOff;
+  const zeile = document.getElementById('glass-row');
+  if (zeile) zeile.classList.toggle('is-disabled', p.glassOff);
+}
+
+/** Eigene Änderung: sofort zeigen, auf dem Gerät merken, zum Namen speichern. */
+function updatePrefs(patch) {
+  state.prefs = normPrefs({ ...state.prefs, ...patch, at: Date.now() });
+  applyPrefs();
+  writeLocalPrefs();
+  savePrefsSoon();
+}
+
+// Der Regler feuert beim Ziehen dutzendfach – gespeichert wird erst, wenn er
+// kurz ruht. Auf dem Gerät liegt der Wert schon vorher (writeLocalPrefs).
+let prefsSaveTimer = null;
+function savePrefsSoon() {
+  clearTimeout(prefsSaveTimer);
+  prefsSaveTimer = setTimeout(savePrefs, 700);
+}
+
+async function savePrefs() {
+  if (state.mode !== 'team' || !state.userName) return;
+  try {
+    await store.setPrefs(favKeyFor(state.userName), state.userName, state.prefs);
+  } catch (err) {
+    console.error(err);
+    showToast('Ansicht konnte nicht gespeichert werden');
+  }
+}
+
+/**
+ * Holt die Ansicht zum Namen. Die neuere Fassung gewinnt: Wurde hier zuletzt
+ * etwas umgestellt, das die Datenbank noch nicht kennt (Seite zu schnell
+ * geschlossen), wird es nachgereicht statt überschrieben.
+ */
+async function loadPrefs() {
+  if (state.mode !== 'team' || !state.userName) return;
+  const key = favKeyFor(state.userName);
+  const remote = await store.getPrefs(key);
+  const lokal = readLocalPrefs();
+  const lokalGehoertMir = !!lokal && (!lokal.owner || lokal.owner === key);
+  const lokalAt = lokalGehoertMir ? Number(lokal.at) || 0 : 0;
+
+  if (remote && (Number(remote.at) || 0) >= lokalAt) {
+    state.prefs = normPrefs(remote);
+    applyPrefs();
+    writeLocalPrefs();
+    return;
+  }
+  // Zum Namen liegt nichts oder Älteres: den aktuellen Stand dort ablegen –
+  // aber nur, wenn überhaupt schon einmal etwas umgestellt wurde.
+  if (state.prefs && state.prefs.at) await savePrefs();
+}
+
+/** Hell/Dunkel wechseln – mit gleitendem Schalter und weicher Überblendung. */
+function chooseTheme(theme) {
+  if (!state.prefs || theme === state.prefs.theme) return;
+  const ruhig = prefersReducedMotion();
+
+  const seg = document.getElementById('theme-seg');
+  if (seg && !ruhig) {
+    // Die Kapsel staucht sich beim Gleiten kurz – wie bei iOS
+    seg.classList.remove('is-moving');
+    void seg.offsetWidth; // Animation neu anstoßen
+    seg.classList.add('is-moving');
+    setTimeout(() => seg.classList.remove('is-moving'), 480);
+  }
+
+  const wechseln = () => updatePrefs({ theme });
+  if (document.startViewTransition && !ruhig) document.startViewTransition(wechseln);
+  else wechseln();
+}
+
+/* ---------------- Glasleisten: Platz für die Speisekarte ---------------- */
+
+/**
+ * Kopf-, Team- und Werkzeugleiste liegen über der Speisekarte, damit die
+ * Gerichte unter dem Glas durchlaufen. Wie hoch die Leisten sind, hängt von
+ * der Breite ab (Umbrüche, Abholzeit in zweiter Reihe, Suche ohne
+ * Kategorien) – deshalb gemessen statt fest eingetragen.
+ */
+let ueberdeckung = 0; // Unterkante der Werkzeugleiste in Pixeln
+let spyTimer = null;
+
+function measureChrome() {
+  const h = document.documentElement;
+  const kopf = document.querySelector('.app-header');
+  const team = document.getElementById('team-bar');
+  const tools = document.getElementById('toolbar');
+
+  const kopfH = kopf ? kopf.offsetHeight : 0;
+  const teamH = team && !team.hidden ? team.offsetHeight : 0;
+  h.style.setProperty('--head-h', kopfH + 'px');
+  h.style.setProperty('--chrome-h', kopfH + teamH + 'px');
+
+  const unten = tools ? Math.round(tools.getBoundingClientRect().bottom) : kopfH + teamH;
+  h.style.setProperty('--overlay-h', unten + 'px');
+
+  if (Math.abs(unten - ueberdeckung) > 2) {
+    ueberdeckung = unten;
+    clearTimeout(spyTimer);
+    spyTimer = setTimeout(setupScrollSpy, 120);
+  }
+}
+
+function watchChrome() {
+  const els = [
+    document.querySelector('.app-header'),
+    document.getElementById('team-bar'),
+    document.getElementById('toolbar'),
+  ].filter(Boolean);
+  if (window.ResizeObserver) {
+    const ro = new ResizeObserver(() => measureChrome());
+    for (const el of els) ro.observe(el);
+  }
+  window.addEventListener('resize', () => {
+    measureChrome();
+    clearTimeout(spyTimer);
+    spyTimer = setTimeout(setupScrollSpy, 150); // Höhe des Bands hängt am Fenster
+  });
+  measureChrome();
 }
 
 /* ---------------- Gruppe wechseln, Menü, Startseite ---------------- */
@@ -1288,6 +1499,9 @@ async function saveName() {
 
   // Favoriten hängen am Namen: beim Wechsel übernehmen, sofern der neue Name
   // noch keine hat – so gehen sie beim Umbenennen nicht verloren.
+  // Ansicht zum neuen Namen holen; hat er noch keine, zieht die jetzige mit
+  await loadPrefs();
+
   if (state.mode === 'team') {
     const alte = state.favorites.slice();
     await loadFavorites();
@@ -1730,11 +1944,25 @@ function clearSearch() {
   input.focus();
 }
 
+let scrollSpy = null;
+
 function setupScrollSpy() {
+  // Bisher kam bei jedem Neuzeichnen ein Beobachter dazu – den alten lösen
+  if (scrollSpy) {
+    scrollSpy.disconnect();
+    scrollSpy = null;
+  }
   const menu = document.getElementById('menu');
   const chips = Array.from(document.querySelectorAll('.cat-chip'));
   const sections = Array.from(document.querySelectorAll('.menu-section'));
-  if (!sections.length) return;
+  if (!sections.length || !menu) return;
+
+  // Beobachtet wird ein schmales Band direkt unter den Glasleisten – was
+  // darüber liegt, ist zwar im Bild, aber vom Glas verdeckt.
+  const hoehe = menu.clientHeight || window.innerHeight;
+  const oben = Math.max(0, Math.min(ueberdeckung, hoehe - 80));
+  const band = Math.max(60, Math.round((hoehe - oben) * 0.3));
+  const unten = Math.max(0, hoehe - oben - band);
 
   const obs = new IntersectionObserver(
     (entries) => {
@@ -1746,9 +1974,10 @@ function setupScrollSpy() {
         }
       });
     },
-    { root: menu, rootMargin: '0px 0px -75% 0px', threshold: 0 }
+    { root: menu, rootMargin: '-' + oben + 'px 0px -' + unten + 'px 0px', threshold: 0 }
   );
   sections.forEach((s) => obs.observe(s));
+  scrollSpy = obs;
 }
 
 /* ---------------- Warenkorb ---------------- */
@@ -2024,14 +2253,22 @@ function renderCart() {
         fmt(round2(p.subtotal)) +
         '</span>';
       wrap.appendChild(head);
-      for (const e of p.items) wrap.appendChild(cartRow(e));
+      wrap.appendChild(cartGroup(p.items));
     }
-  } else {
-    for (const e of state.items) wrap.appendChild(cartRow(e));
+  } else if (hasItems) {
+    wrap.appendChild(cartGroup(state.items));
   }
 
   renderBreakdown();
   updateCartBar();
+}
+
+/** Positionen einer Person als zusammenhängender Block (wie iOS-Listen). */
+function cartGroup(items) {
+  const block = document.createElement('div');
+  block.className = 'cart-group';
+  for (const e of items) block.appendChild(cartRow(e));
+  return block;
 }
 
 /** Aktualisiert die Warenkorb-Leiste des Handy-Layouts. */
@@ -2970,12 +3207,41 @@ function bindEvents() {
     closeAccount();
     openNameGate();
   });
-  // Klick irgendwo daneben schließt das Fenster
+  // Klick irgendwo daneben schließt das Fenster. Maßgeblich ist, wo der
+  // Klick begann: wer den Regler zieht und außerhalb loslässt, will nicht
+  // das Fenster schließen.
+  let druckImFenster = false;
+  document.addEventListener('pointerdown', (e) => {
+    druckImFenster = document.getElementById('account-panel').contains(e.target);
+  });
   document.addEventListener('click', (e) => {
     if (!accountOffen()) return;
+    if (druckImFenster) return;
     if (document.getElementById('account-panel').contains(e.target)) return;
     closeAccount();
   });
+
+  // Ansicht: Hell/Dunkel
+  for (const b of document.querySelectorAll('.seg-opt')) {
+    b.addEventListener('click', () => chooseTheme(b.dataset.themeChoice));
+  }
+  document.getElementById('theme-seg').addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') chooseTheme('light');
+    else if (e.key === 'ArrowRight') chooseTheme('dark');
+    else return;
+    e.preventDefault();
+    const ziel = document.querySelector('.seg-opt[aria-checked="true"]');
+    if (ziel) ziel.focus();
+  });
+
+  // Ansicht: Transparenz
+  const regler = document.getElementById('glass-range');
+  regler.addEventListener('input', () =>
+    updatePrefs({ transparency: Number(regler.value) })
+  );
+  document.getElementById('glass-off').addEventListener('change', (e) =>
+    updatePrefs({ glassOff: e.target.checked })
+  );
   // Dreht jemand das Handy, sitzt der Anker sonst falsch
   window.addEventListener('resize', () => {
     if (accountOffen()) accountAnkern();

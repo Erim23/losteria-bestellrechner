@@ -182,6 +182,42 @@ export async function setFavorites(nameKey, displayName, items) {
   );
 }
 
+/* ---------------- Ansicht (Hell/Dunkel, Transparenz) ---------------- */
+
+/**
+ * Hängt wie die Favoriten am Namen, damit Rechner und Handy gleich aussehen.
+ * Eigenes Dokument unter "rounds" – die vorhandenen Zugriffsregeln greifen.
+ */
+const PREFS_ID = '_einstellungen';
+
+function prefsRef() {
+  return doc(db, 'rounds', PREFS_ID);
+}
+
+/** Liefert die gespeicherte Ansicht oder null, wenn es (noch) keine gibt. */
+export async function getPrefs(nameKey) {
+  try {
+    const snap = await getDoc(prefsRef());
+    const data = snap.exists() ? snap.data() : {};
+    const alle = data.byName && typeof data.byName === 'object' ? data.byName : {};
+    const eintrag = alle[nameKey];
+    return eintrag && eintrag.prefs && typeof eintrag.prefs === 'object'
+      ? eintrag.prefs
+      : null;
+  } catch (err) {
+    console.error('Ansicht nicht lesbar:', err);
+    return null;
+  }
+}
+
+export async function setPrefs(nameKey, displayName, prefs) {
+  await setDoc(
+    prefsRef(),
+    { byName: { [nameKey]: { name: displayName, prefs } } },
+    { merge: true }
+  );
+}
+
 /** Entfernt alle Positionen einer Runde (beim Löschen einer Gruppe). */
 export async function wipeRound(targetRoundId) {
   const snap = await getDocs(collection(db, 'rounds', targetRoundId, 'items'));

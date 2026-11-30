@@ -23,6 +23,111 @@
   --shadow-sm: 0 2px 8px rgba(60, 45, 25, 0.08);
   --shadow-up: 0 -8px 24px rgba(60, 45, 25, 0.18);
   --radius: 14px;
+
+  color-scheme: light;
+
+  /* Bisher fest verdrahtet – als Werte, damit Dunkel sie umstellen kann */
+  --toast-bg: #2a2622;
+  --toast-ink: #fff;
+  --scroll-thumb: #d8ceba;
+  --ok-bg: #e7f5ec;
+  --ok-ink: #1c6b3a;
+  --ok-line: #a9d7ba;
+  --ok-bg-hover: #d9eee1;
+  --chip-on-photo: rgba(255, 255, 255, 0.9);
+  --hover-soft: rgba(0, 0, 0, 0.07);
+  --fill-soft: rgba(120, 104, 96, 0.16); /* Spur von Regler, Schalter, Kapsel */
+  --head-ink: #a80020; /* Rot auf weißem Knopf in der (immer roten) Kopfzeile */
+
+  /* ---- Glas ----
+     --glass-t kommt vom Regler: 0 = deckend, 1 = so durchsichtig wie erlaubt.
+     Jede Fläche hat eine Untergrenze für die Deckkraft, damit Text lesbar
+     bleibt; der Warenkorb mit den Beträgen bleibt am dichtesten. */
+  --glass-t: 0.4;
+  --glass-rgb: 255, 255, 255;
+  --head-from: 168, 0, 32;
+  --head-to: 219, 0, 42;
+  --a-bar: calc(1 - var(--glass-t) * 0.6); /* Team- und Werkzeugleiste */
+  --a-cart: calc(1 - var(--glass-t) * 0.42); /* Warenkorb */
+  --a-pop: calc(1 - var(--glass-t) * 0.36); /* schwebende Fenster */
+  --a-head: calc(1 - var(--glass-t) * 0.32); /* rote Kopfzeile: Markenfarbe bleibt */
+  --glass-blur: calc(10px + var(--glass-t) * 16px);
+  --glass-sat: 180%;
+  --glass-rim: rgba(255, 255, 255, 0.95);
+  --glass-edge: rgba(100, 30, 50, 0.08);
+  --glass-shadow: rgba(120, 30, 55, 0.12);
+
+  /* Hintergrund: weiche Farbfelder geben dem Glas etwas zum Brechen */
+  --backdrop:
+    radial-gradient(58% 52% at 6% -6%, #ffe0d2, transparent 70%),
+    radial-gradient(46% 42% at 96% 4%, #ffebc8, transparent 72%),
+    radial-gradient(52% 50% at 82% 104%, #ffd9e2, transparent 70%),
+    linear-gradient(180deg, #faf4ec, #f3eadd);
+
+  /* Höhe der Leisten – misst app.js; das hier gilt nur bis dahin */
+  --head-h: 66px;
+  --chrome-h: 106px;
+  --overlay-h: 236px;
+}
+
+/* ---- Dunkel ---- */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --cream: #1b1416;
+  --cream-2: #2a2023;
+  --paper: #241b1e;
+  --ink: #f2e9e5;
+  --muted: #a6979a;
+
+  /* Rot als Fläche bleibt kräftig; Rot als Schrift muss auf Dunkel hell sein */
+  --primary: #e0153c;
+  --primary-light: #f53158;
+  --primary-dark: #ff6b82;
+  --primary-darker: #ff8fa0;
+  --primary-tint: rgba(255, 80, 110, 0.14);
+
+  --positive: #5cc48a;
+  --warn: #e7a93f;
+  --warn-bg: rgba(231, 169, 63, 0.14);
+
+  --line: #3a2d31;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-up: 0 -10px 28px rgba(0, 0, 0, 0.5);
+
+  --toast-bg: #f2e9e5;
+  --toast-ink: #1b1416;
+  --scroll-thumb: #4a3a3f;
+  --ok-bg: rgba(92, 196, 138, 0.14);
+  --ok-ink: #8fe0b2;
+  --ok-line: rgba(92, 196, 138, 0.35);
+  --ok-bg-hover: rgba(92, 196, 138, 0.22);
+  --chip-on-photo: rgba(28, 20, 23, 0.72);
+  --hover-soft: rgba(255, 255, 255, 0.08);
+  --fill-soft: rgba(255, 255, 255, 0.1);
+
+  --glass-rgb: 36, 26, 30;
+  --head-from: 104, 0, 20;
+  --head-to: 160, 0, 32;
+  --glass-sat: 150%;
+  --glass-rim: rgba(255, 255, 255, 0.13);
+  --glass-edge: rgba(255, 255, 255, 0.06);
+  --glass-shadow: rgba(0, 0, 0, 0.42);
+
+  --backdrop:
+    radial-gradient(60% 52% at 6% -8%, #4a1424, transparent 70%),
+    radial-gradient(48% 42% at 96% 2%, #3a1a10, transparent 72%),
+    radial-gradient(56% 50% at 84% 106%, #3d0f21, transparent 70%),
+    linear-gradient(180deg, #19110f, #110b0c);
+}
+
+/* Wer am Gerät "Transparenz reduzieren" eingestellt hat, sieht schon beim
+   ersten Zeichnen deckende Flächen (app.js übernimmt das danach). */
+@media (prefers-reduced-transparency: reduce) {
+  :root:not([style*="--glass-t"]) {
+    --glass-t: 0;
+  }
 }
 
 * {
@@ -47,7 +152,8 @@ body {
 body {
   font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
   color: var(--ink);
-  background: var(--cream);
+  background: var(--backdrop);
+  background-color: var(--cream);
   display: flex;
   flex-direction: column;
   height: 100vh;
@@ -58,19 +164,95 @@ body {
   color: var(--muted);
 }
 
+/* ==========================================================
+   Glas
+   ----------------------------------------------------------
+   Nur für Leisten und schwebende Bedienelemente. Gerichte, Dialoge und
+   Beträge bleiben fest – Glas gehört zur Bedienebene, nicht zum Inhalt.
+   Bewusst ohne Randbrechung (SVG-Verzerrung): die läuft nur in Chromium,
+   kostet beim Scrollen Rechenzeit und geht bei geringer Transparenz unter.
+   ========================================================== */
+.glass {
+  background: rgba(var(--glass-rgb), var(--a-bar));
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  box-shadow:
+    inset 0 1px 0 var(--glass-rim),
+    0 0 0 1px var(--glass-edge),
+    0 12px 30px var(--glass-shadow);
+  isolation: isolate;
+}
+/* Glanzkante: oben links hell, zur Mitte hin auslaufend */
+.glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    140deg,
+    var(--glass-rim),
+    rgba(255, 255, 255, 0.18) 34%,
+    rgba(255, 255, 255, 0) 58%,
+    rgba(255, 255, 255, 0.45)
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+[data-theme="dark"] .glass::before {
+  opacity: 0.35;
+}
+
+/* Rote Ausprägung: Kopfzeile und Warenkorb-Leiste am Handy.
+   Was dahinter liegt, wird abgedunkelt: Rot über Hellem wirkt sonst rosa
+   verwaschen, Rot über Dunklem bleibt L'Osteria-Rot. */
+.glass-red {
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(150%) brightness(0.55);
+  backdrop-filter: blur(var(--glass-blur)) saturate(150%) brightness(0.55);
+  background: linear-gradient(
+    135deg,
+    rgba(var(--head-from), var(--a-head)),
+    rgba(var(--head-to), calc(var(--a-head) * 0.94))
+  );
+  color: #fff;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    0 10px 30px rgba(120, 0, 30, 0.22);
+}
+.glass-red::before {
+  opacity: 0.55;
+}
+
+/* Transparenz aus: deckend wie vor Liquid Glass, ohne Unschärfe und Glanz */
+[data-glass="off"] .glass {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+[data-glass="off"] .glass::before {
+  display: none;
+}
+
 /* ---- Header ---- */
 .app-header {
-  position: relative; /* Bezugspunkt für die mittige Abholanzeige */
+  /* Fest oben; zugleich Bezugspunkt für die mittige Abholanzeige */
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
   display: flex;
   align-items: center;
   gap: 24px;
   padding: 14px 22px;
-  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
   color: #fff;
-  box-shadow: var(--shadow);
-  z-index: 20;
-  /* darf nicht schrumpfen, sonst wird der Inhalt abgeschnitten */
-  flex-shrink: 0;
+  z-index: 30;
 }
 
 .brand {
@@ -144,6 +326,7 @@ body {
 }
 
 .menu-pane {
+  position: relative; /* Bezug für den schwebenden Werkzeugblock */
   flex: 1;
   min-width: 0;
   display: flex;
@@ -151,14 +334,22 @@ body {
   min-height: 0;
 }
 
+/* Suche und Kategorien als ein Stück Glas über der Speisekarte */
+.toolbar {
+  position: absolute;
+  top: calc(var(--chrome-h) + 12px);
+  left: 14px;
+  right: 14px;
+  z-index: 5;
+  border-radius: 22px;
+}
+
 /* Suchleiste */
 .search-bar {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 10px 22px;
-  background: var(--cream-2);
-  border-bottom: 1px solid var(--line);
+  padding: 11px 12px 5px;
   flex-shrink: 0;
 }
 
@@ -209,6 +400,10 @@ body {
 body.searching .cat-nav {
   display: none;
 }
+/* ... und das Suchfeld sitzt dann allein und mittig im Glasblock */
+body.searching .search-bar {
+  padding-bottom: 11px;
+}
 
 .search-empty {
   padding: 48px 22px;
@@ -221,10 +416,11 @@ body.searching .cat-nav {
   display: flex;
   gap: 8px;
   overflow-x: auto;
-  padding: 12px 22px;
-  background: var(--cream-2);
-  border-bottom: 1px solid var(--line);
-  /* feste Höhe behalten – sonst quetscht die lange Speisekarte die Chips zusammen */
+  padding: 7px 12px 11px;
+  border-radius: 0 0 22px 22px;
+  /* schmale Laufleiste – mit der Maus braucht man sie, schön ist sie nicht */
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb) transparent;
   flex-shrink: 0;
 }
 
@@ -250,15 +446,22 @@ body.searching .cat-nav {
   border-color: var(--primary);
 }
 
-/* Speisekarte */
+/* Speisekarte: beginnt ganz oben und läuft unter den Leisten durch.
+   Der Abstand oben hält den Anfang frei, bis man scrollt. */
 .menu {
+  flex: 1;
   overflow-y: auto;
-  padding: 8px 22px 40px;
+  padding: calc(var(--overlay-h) + 4px) 22px 40px;
   min-height: 0;
+}
+/* Laufleiste erst unterhalb der Kopf- und Teamleiste beginnen lassen */
+.menu::-webkit-scrollbar-track {
+  margin-top: calc(var(--chrome-h) + 8px);
 }
 
 .menu-section {
-  scroll-margin-top: 12px;
+  /* Sprung über die Kategorien landet unter dem Werkzeugblock */
+  scroll-margin-top: calc(var(--overlay-h) + 6px);
   padding-top: 22px;
 }
 
@@ -279,7 +482,7 @@ body.searching .cat-nav {
 
 .dish {
   background: var(--paper);
-  border-radius: var(--radius);
+  border-radius: 18px;
   box-shadow: var(--shadow-sm);
   overflow: hidden;
   display: flex;
@@ -366,13 +569,18 @@ body.searching .cat-nav {
 
 /* ---- Warenkorb ---- */
 .cart-pane {
+  position: relative;
   width: 372px;
   flex-shrink: 0;
-  background: var(--paper);
-  border-left: 1px solid var(--line);
+  /* beginnt unter Kopf- und Teamleiste und reicht bis ganz nach unten */
+  margin: calc(var(--chrome-h) + 12px) 14px 0 0;
+  border-radius: 24px 24px 0 0;
   display: flex;
   flex-direction: column;
   min-height: 0;
+}
+.cart-pane.glass {
+  background: rgba(var(--glass-rgb), var(--a-cart));
 }
 
 .cart-head {
@@ -429,23 +637,40 @@ body.searching .cat-nav {
 .cart-items {
   flex: 1;
   overflow-y: auto;
-  padding: 0 20px;
+  padding: 0 16px 12px;
   min-height: 0;
+}
+
+/* Positionen einer Person als ein Block – wie gruppierte Listen bei iOS */
+.cart-group {
+  background: var(--paper);
+  border-radius: 16px;
+  padding: 0 12px;
+  box-shadow:
+    0 0 0 1px var(--glass-edge),
+    0 2px 8px rgba(60, 45, 25, 0.05);
+}
+.cart-group + .cart-group {
+  margin-top: 10px;
 }
 
 .cart-row {
   display: grid;
   grid-template-columns: 44px 1fr auto;
-  gap: 10px;
+  gap: 11px;
   align-items: center;
-  padding: 12px 0;
+  padding: 11px 0;
   border-bottom: 1px solid var(--line);
 }
+.cart-group .cart-row:last-child {
+  border-bottom: none;
+}
 
+/* Gerichtefoto rund – wie ein Profilbild, nur mit dem Essen */
 .cart-thumb {
   width: 44px;
   height: 44px;
-  border-radius: 8px;
+  border-radius: 50%;
   object-fit: cover;
   background: var(--cream-2);
 }
@@ -502,9 +727,9 @@ body.searching .cat-nav {
 
 /* ---- Rechner ---- */
 .calc {
-  border-top: 2px solid var(--line);
+  border-top: 1px solid var(--line);
   padding: 16px 20px 20px;
-  background: var(--cream);
+  background: transparent;
   /* darf nicht schrumpfen, sonst wird die Aufschlüsselung abgeschnitten */
   flex-shrink: 0;
 }
@@ -647,12 +872,10 @@ body.searching .cat-nav {
   padding: 14px 18px;
   border: none;
   border-radius: 999px;
-  background: var(--primary);
   color: #fff;
   font-size: 15px;
   font-weight: 600;
   font-family: inherit;
-  box-shadow: var(--shadow);
   cursor: pointer;
 }
 .cart-bar-left {
@@ -681,8 +904,8 @@ body.searching .cat-nav {
   bottom: 24px;
   left: 50%;
   transform: translateX(-50%) translateY(20px);
-  background: var(--ink);
-  color: #fff;
+  background: var(--toast-bg);
+  color: var(--toast-ink);
   padding: 11px 20px;
   border-radius: 999px;
   box-shadow: var(--shadow);
@@ -707,7 +930,7 @@ body.searching .cat-nav {
 .menu::-webkit-scrollbar-thumb,
 .cart-items::-webkit-scrollbar-thumb,
 .cat-nav::-webkit-scrollbar-thumb {
-  background: #d8ceba;
+  background: var(--scroll-thumb);
   border-radius: 999px;
 }
 
@@ -740,7 +963,7 @@ body.searching .cat-nav {
   }
 
   .search-bar {
-    padding: 8px 16px;
+    padding: 9px 10px 4px;
   }
   .search-input {
     height: 40px;
@@ -750,11 +973,21 @@ body.searching .cat-nav {
     display: none;
   }
   .cat-nav {
-    padding: 10px 16px;
+    padding: 6px 10px 9px;
+    scrollbar-width: none; /* am Handy wischt man ohnehin */
+  }
+  .cat-nav::-webkit-scrollbar {
+    display: none;
   }
   .menu {
-    /* Platz für die Warenkorb-Leiste am unteren Rand */
-    padding: 4px 16px 96px;
+    /* oben unter den Leisten frei, unten Platz für die Warenkorb-Leiste */
+    padding: calc(var(--overlay-h) + 2px) 16px 96px;
+  }
+  .toolbar {
+    left: 10px;
+    right: 10px;
+    top: calc(var(--chrome-h) + 8px);
+    border-radius: 20px;
   }
   .card-grid {
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
@@ -781,9 +1014,9 @@ body.searching .cat-nav {
     width: 100%;
     height: 88vh;
     max-height: 88vh;
-    border-left: none;
-    border-top-left-radius: 20px;
-    border-top-right-radius: 20px;
+    margin: 0;
+    border-top-left-radius: 22px;
+    border-top-right-radius: 22px;
     box-shadow: var(--shadow-up);
     transform: translateY(101%);
     transition: transform 0.25s ease;
@@ -821,16 +1054,23 @@ body.searching .cat-nav {
    ========================================================== */
 
 .team-bar {
+  position: fixed;
+  top: var(--head-h);
+  left: 0;
+  right: 0;
+  z-index: 29;
   display: flex;
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
-  flex-shrink: 0;
   padding: 8px 22px;
-  background: var(--paper);
-  border-bottom: 1px solid var(--line);
   font-size: 13.5px;
   color: var(--ink);
+}
+.team-bar.glass {
+  box-shadow:
+    inset 0 -1px 0 var(--glass-edge),
+    0 8px 22px var(--glass-shadow);
 }
 .team-sep {
   color: var(--line);
@@ -885,12 +1125,18 @@ body.searching .cat-nav {
   justify-content: space-between;
   align-items: baseline;
   gap: 8px;
-  margin-top: 14px;
-  padding-bottom: 4px;
-  font-size: 13px;
+  margin: 16px 6px 7px;
+  font-size: 14px;
   font-weight: 700;
   color: var(--primary-dark);
-  border-bottom: 2px solid var(--primary-tint);
+}
+.person-head:first-child {
+  margin-top: 4px;
+}
+.person-head > span:last-child {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
 }
 .you {
   font-weight: 400;
@@ -1123,7 +1369,7 @@ body.searching .cat-nav {
   height: 32px;
   border: none;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.9);
+  background: var(--chip-on-photo);
   color: var(--muted);
   font-size: 16px;
   line-height: 1;
@@ -1388,7 +1634,7 @@ body.searching .cat-nav {
 }
 .mg-tool:hover {
   opacity: 1;
-  background: rgba(0, 0, 0, 0.07);
+  background: var(--hover-soft);
 }
 .menu-group.is-active .mg-tool:hover {
   background: rgba(255, 255, 255, 0.25);
@@ -1498,7 +1744,7 @@ body.searching .cat-nav {
 /* Account-Knopf bleibt sichtbar hervorgehoben, solange das Fenster offen ist */
 .account-btn.is-on {
   background: #fff;
-  color: var(--primary-dark);
+  color: var(--head-ink);
   border-color: #fff;
 }
 
@@ -1522,14 +1768,21 @@ body.searching .cat-nav {
   top: 62px; /* Rückfallwert – gesetzt wird er beim Öffnen aus der Kopfhöhe */
   right: 12px;
   z-index: 60;
-  width: 288px;
+  width: 304px;
   max-width: calc(100vw - 24px);
+  max-height: calc(100vh - var(--head-h) - 24px);
+  overflow-y: auto;
   padding: 16px;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--paper);
-  box-shadow: 0 18px 44px rgba(60, 45, 25, 0.26);
-  animation: account-auf 0.16s ease-out;
+  border-radius: 22px;
+  animation: account-auf 0.18s ease-out;
+  transform-origin: top right;
+}
+.account-panel.glass {
+  background: rgba(var(--glass-rgb), var(--a-pop));
+  box-shadow:
+    inset 0 1px 0 var(--glass-rim),
+    0 0 0 1px var(--glass-edge),
+    0 22px 50px var(--glass-shadow);
 }
 @keyframes account-auf {
   from {
@@ -1600,9 +1853,9 @@ body.searching .cat-nav {
   width: 100%;
   margin-top: 14px;
   padding: 11px;
-  border: 1px solid var(--line);
+  border: none;
   border-radius: 12px;
-  background: var(--cream);
+  background: var(--fill-soft);
   color: var(--ink);
   font-size: 14.5px;
   font-weight: 600;
@@ -1978,18 +2231,18 @@ body.searching .cat-nav {
 
 /* Telefonknopf oben rechts: gefüllt, sobald bestellt wurde. */
 .order-btn:hover {
-  transform: scale(1.08); /* kein Drehen wie beim Glücksrad */
+  transform: scale(1.08);
 }
 .order-btn.is-on {
   background: #fff;
   border-color: #fff;
-  color: var(--primary-dark);
+  color: var(--head-ink);
 }
 
 /* Status in der Bestellrunden-Leiste */
 .order-chip {
-  background: #e7f5ec;
-  color: #1c6b3a;
+  background: var(--ok-bg);
+  color: var(--ok-ink);
 }
 .order-chip::before {
   content: '📞';
@@ -2010,12 +2263,12 @@ body.searching .cat-nav {
   margin-top: 16px;
 }
 #readout-called.is-on {
-  background: #e7f5ec;
-  color: #1c6b3a;
-  box-shadow: inset 0 0 0 1px #a9d7ba;
+  background: var(--ok-bg);
+  color: var(--ok-ink);
+  box-shadow: inset 0 0 0 1px var(--ok-line);
 }
 #readout-called.is-on:hover {
-  background: #d9eee1;
+  background: var(--ok-bg-hover);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2047,14 +2300,319 @@ body.searching .cat-nav {
 
 @media (max-width: 480px) {
   /* Auf dem Handy bekommt die Abholzeit eine eigene Zeile, damit die
-     Knöpfe zum Verschieben erreichbar bleiben. */
+     Knöpfe zum Verschieben erreichbar bleiben. Alles andere muss in die
+     erste Zeile passen: der Lokalname wäre hier ohnehin bis zur
+     Unkenntlichkeit gekürzt und schob den letzten Knopf in eine zweite Reihe. */
   .app-header {
     flex-wrap: wrap;
+    gap: 10px;
+  }
+  .app-header .venue-info {
+    display: none;
+  }
+  .app-header .brand {
+    margin-right: auto;
   }
   .pickup-timer {
     order: 10;
     width: 100%;
     flex: none;
     gap: 14px;
+  }
+}
+
+/* ==========================================================
+   Ansicht im Account-Fenster: Hell/Dunkel, Transparenz
+   ========================================================== */
+.set-label {
+  margin: 20px 2px 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Segmentschalter: das helle Feld gleitet unter die gewählte Seite */
+.seg {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--fill-soft);
+  /* eigene Ebene beim Überblenden, sonst sähe man das Feld doppelt */
+  view-transition-name: theme-seg;
+}
+.seg-pill {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  left: 3px;
+  width: calc(50% - 3px);
+  border-radius: 999px;
+  background: #fff;
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.12),
+    0 0 0 0.5px rgba(0, 0, 0, 0.04);
+  /* leicht überschwingend, wie eine Feder */
+  transition: translate 0.42s cubic-bezier(0.3, 1.32, 0.45, 1);
+}
+[data-theme="dark"] .seg-pill {
+  translate: 100% 0;
+  background: #4b3a40;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+}
+/* Unterwegs staucht sich das Feld kurz und federt zurück */
+.seg.is-moving .seg-pill {
+  animation: seg-federn 0.42s ease-out;
+}
+@keyframes seg-federn {
+  0% {
+    scale: 1 1;
+  }
+  35% {
+    scale: 1.12 0.86;
+  }
+  70% {
+    scale: 0.97 1.04;
+  }
+  100% {
+    scale: 1 1;
+  }
+}
+.seg-opt {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+.seg-opt[aria-checked="true"] {
+  color: var(--ink);
+}
+.seg-opt[data-theme-choice="light"][aria-checked="true"] svg {
+  color: #f0a000; /* Sonne */
+}
+.seg-opt[data-theme-choice="dark"][aria-checked="true"] svg {
+  color: #c3b5ff; /* Mond */
+}
+.seg-opt:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+/* Regler */
+.set-row {
+  margin-top: 18px;
+  transition: opacity 0.2s ease;
+}
+.set-row.is-disabled {
+  opacity: 0.42;
+}
+.set-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 0 2px 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.set-head output {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.range-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+}
+.range-icon {
+  flex-shrink: 0;
+}
+
+.ios-range {
+  --fill: 40%;
+  flex: 1;
+  min-width: 0;
+  height: 30px;
+  margin: 0;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+.ios-range:disabled {
+  cursor: not-allowed;
+}
+.ios-range:focus {
+  outline: none;
+}
+.ios-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    var(--primary) var(--fill),
+    var(--fill-soft) var(--fill)
+  );
+}
+.ios-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 26px;
+  height: 26px;
+  margin-top: -10px;
+  border: none;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow:
+    0 2px 7px rgba(0, 0, 0, 0.22),
+    0 0 0 0.5px rgba(0, 0, 0, 0.06);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+/* Beim Greifen wird der Knopf zur breiten Linse – wie bei iOS mit Liquid Glass */
+.ios-range:active:not(:disabled)::-webkit-slider-thumb {
+  transform: scale(1.42, 1.08);
+  box-shadow:
+    0 4px 14px rgba(0, 0, 0, 0.24),
+    0 0 0 0.5px rgba(0, 0, 0, 0.06);
+}
+.ios-range:focus-visible::-webkit-slider-thumb {
+  box-shadow:
+    0 2px 7px rgba(0, 0, 0, 0.22),
+    0 0 0 4px var(--primary-tint);
+}
+.ios-range::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--fill-soft);
+}
+.ios-range::-moz-range-progress {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--primary);
+}
+.ios-range::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border: none;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow:
+    0 2px 7px rgba(0, 0, 0, 0.22),
+    0 0 0 0.5px rgba(0, 0, 0, 0.06);
+  transition: transform 0.16s ease;
+}
+.ios-range:active:not(:disabled)::-moz-range-thumb {
+  transform: scale(1.42, 1.08);
+}
+
+/* Schalter "Transparenz aus" */
+.set-switch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 18px;
+  cursor: pointer;
+}
+.set-switch-text b {
+  display: block;
+  margin: 0 2px;
+  font-size: 14px;
+}
+.set-switch-text small {
+  display: block;
+  margin: 2px 2px 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+/* Das echte Kästchen bleibt bedienbar (Tastatur, Vorleser), nur unsichtbar */
+.switch-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+.ios-switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 51px;
+  height: 31px;
+  border-radius: 999px;
+  background: var(--fill-soft);
+  transition: background 0.25s ease;
+}
+.ios-switch::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.15),
+    0 1px 1px rgba(0, 0, 0, 0.16);
+  transition: translate 0.3s cubic-bezier(0.3, 1.3, 0.5, 1);
+}
+.switch-input:checked + .ios-switch {
+  background: #34c759; /* iOS-Grün: an */
+}
+.switch-input:checked + .ios-switch::after {
+  translate: 20px 0;
+}
+.switch-input:focus-visible + .ios-switch {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.account-panel .account-hint {
+  margin-top: 18px;
+}
+
+/* Hell/Dunkel: weiche Überblendung der ganzen Seite. Der Schalter hat eine
+   eigene Ebene und zeigt nur sein Gleiten – nicht das alte Bild darunter. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.32s;
+}
+::view-transition-group(theme-seg),
+::view-transition-new(theme-seg) {
+  animation: none;
+}
+::view-transition-old(theme-seg) {
+  animation: none;
+  opacity: 0;
+}
+
+/* Linkfarbe auf Dunkel: das hellere Rot, sonst zu wenig Kontrast */
+[data-theme="dark"] .link-btn {
+  color: var(--primary-dark);
+}
+[data-theme="dark"] .link-btn:hover {
+  color: var(--primary-darker);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seg-pill,
+  .ios-switch::after {
+    transition-duration: 0.01s;
   }
 }

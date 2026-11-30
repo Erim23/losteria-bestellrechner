@@ -4,10 +4,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>L'Osteria Bestellrechner</title>
+    <script>
+      // Ansicht vor dem ersten Zeichnen setzen – sonst blitzt bei dunkler
+      // Einstellung kurz die helle Seite auf. Maßgeblich bleibt das, was
+      // app.js danach zum Namen aus der Datenbank lädt.
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem('losteria-ansicht') || 'null');
+          if (!p) return;
+          var h = document.documentElement;
+          if (p.theme === 'dark') h.setAttribute('data-theme', 'dark');
+          var t = p.glassOff ? 0 : Math.max(0, Math.min(100, Number(p.transparency) || 0));
+          h.style.setProperty('--glass-t', String(t / 100));
+          if (t === 0) h.setAttribute('data-glass', 'off');
+        } catch (e) {}
+      })();
+    </script>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="app-header">
+    <header class="app-header glass glass-red">
       <button id="menu-open" class="menu-btn" aria-label="Menü öffnen" title="Gruppen">
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
           <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" />
@@ -64,7 +80,7 @@
     <!-- Eigene Einstellungen; schwebt unter dem Account-Knopf -->
     <div
       id="account-panel"
-      class="account-panel"
+      class="account-panel glass"
       role="dialog"
       aria-label="Einstellungen"
       hidden
@@ -84,14 +100,59 @@
         Namen ändern
       </button>
 
+      <div class="set-label">Erscheinungsbild</div>
+      <div id="theme-seg" class="seg" role="radiogroup" aria-label="Erscheinungsbild">
+        <span class="seg-pill" aria-hidden="true"></span>
+        <button class="seg-opt" type="button" role="radio" data-theme-choice="light" aria-checked="true">
+          <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.3" fill="currentColor" />
+            <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" />
+            </g>
+          </svg>
+          <span>Hell</span>
+        </button>
+        <button class="seg-opt" type="button" role="radio" data-theme-choice="dark" aria-checked="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a.6.6 0 0 0-.8-.7A9.4 9.4 0 1 0 20.9 15.4a.6.6 0 0 0-.7-.8z" fill="currentColor" />
+          </svg>
+          <span>Dunkel</span>
+        </button>
+      </div>
+
+      <div id="glass-row" class="set-row">
+        <div class="set-head">
+          <label for="glass-range">Transparenz</label>
+          <output id="glass-value" for="glass-range">40 %</output>
+        </div>
+        <div class="range-wrap">
+          <svg class="range-icon" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+            <rect x="3" y="3" width="14" height="14" rx="4" fill="currentColor" />
+          </svg>
+          <input id="glass-range" class="ios-range" type="range" min="0" max="100" step="5" value="40" />
+          <svg class="range-icon" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+            <rect x="3.75" y="3.75" width="12.5" height="12.5" rx="3.5" fill="currentColor" fill-opacity=".22" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+        </div>
+      </div>
+
+      <label class="set-switch" for="glass-off">
+        <span class="set-switch-text">
+          <b>Transparenz aus</b>
+          <small>Deckende Flächen wie vor Liquid Glass</small>
+        </span>
+        <input id="glass-off" class="switch-input" type="checkbox" role="switch" />
+        <span class="ios-switch" aria-hidden="true"></span>
+      </label>
+
       <p class="account-hint">
-        Favoriten hängen am Namen: Trag denselben Namen auf einem anderen Gerät
-        ein, dann hast du sie dort auch.
+        Ansicht und Favoriten hängen an deinem Namen – auf einem anderen Gerät
+        mit demselben Namen sieht alles gleich aus.
       </p>
     </div>
 
     <!-- Team-Leiste: Bestellrunde, eigener Name, Teilen, Ableseansicht -->
-    <div id="team-bar" class="team-bar" hidden>
+    <div id="team-bar" class="team-bar glass" hidden>
       <span class="team-round" id="team-round"></span>
       <span class="team-sep">·</span>
       <span class="team-me">
@@ -106,6 +167,7 @@
 
     <div class="layout">
       <main class="menu-pane">
+        <div id="toolbar" class="toolbar glass">
         <div class="search-bar">
           <input
             id="search-input"
@@ -121,12 +183,13 @@
           <span id="search-count" class="search-count" hidden></span>
         </div>
         <nav id="cat-nav" class="cat-nav"></nav>
+        </div>
         <div id="menu" class="menu">
           <div class="loading">Lade Speisekarte …</div>
         </div>
       </main>
 
-      <aside class="cart-pane">
+      <aside class="cart-pane glass">
         <div class="cart-head">
           <h2>Warenkorb</h2>
           <button id="cart-clear" class="link-btn" hidden>
@@ -178,7 +241,7 @@
 
     <!-- Handy-Layout: Leiste am unteren Rand öffnet den Warenkorb -->
     <div id="sheet-backdrop" class="sheet-backdrop"></div>
-    <button id="cart-bar" class="cart-bar">
+    <button id="cart-bar" class="cart-bar glass glass-red">
       <span class="cart-bar-left">
         <span aria-hidden="true">🛒</span>
         <span id="cart-bar-count">0 Artikel</span>
@@ -353,43 +416,42 @@
     <!-- Einmaliger Hinweis auf Neuerungen -->
     <div id="news-modal" class="overlay" hidden>
       <div class="dialog news-dialog">
-        <h2 class="dialog-title news-title">
-          Bestellt-Knopf, Abholzeit und Namen beim Ablesen
-        </h2>
+        <h2 class="dialog-title news-title">Neues Aussehen: Glas, Hell und Dunkel</h2>
 
         <div class="news-item">
-          <span class="news-icon" aria-hidden="true">☎</span>
+          <span class="news-icon" aria-hidden="true">✨</span>
           <div>
-            <b>Bestellt markieren</b>
+            <b>Leisten aus Glas</b>
             <p>
-              Wer angerufen hat, tippt oben rechts auf das Telefon – oder unten
-              in der Ableseübersicht auf „Bestellt“. Dann sehen alle, dass die
-              Bestellung raus ist, mit Uhrzeit und Namen. Nochmal tippen nimmt
-              es wieder zurück.
+              Kopfzeile, Suche und Warenkorb sind jetzt durchscheinend – die
+              Speisekarte läuft beim Scrollen sichtbar darunter durch. Im
+              Warenkorb stehen die Gerichte jeder Person in einem eigenen Block,
+              mit rundem Foto.
             </p>
           </div>
         </div>
 
         <div class="news-item">
-          <span class="news-icon" aria-hidden="true">⏱</span>
+          <span class="news-icon" aria-hidden="true">👤</span>
           <div>
-            <b>Abholzeit</b>
+            <b>Account statt Glücksrad</b>
             <p>
-              Mit dem Anruf startet oben in der Mitte eine Abholzeit von 15
-              Minuten. Mit „+“ und „−“ verschiebt sie jeder für alle. Ist die
-              Zeit um, meldet sich die Seite – bei allen, die sie geöffnet haben.
+              Oben rechts sitzt jetzt ein Männchen. Dort änderst du deinen Namen
+              und stellst die Ansicht ein. Das Glücksrad ist weg – wer abholt,
+              klärt ihr ja ohnehin im Büro.
             </p>
           </div>
         </div>
 
         <div class="news-item">
-          <span class="news-icon" aria-hidden="true">👥</span>
+          <span class="news-icon" aria-hidden="true">🌙</span>
           <div>
-            <b>Namen beim Ablesen</b>
+            <b>Hell oder Dunkel, mehr oder weniger Glas</b>
             <p>
-              In der Ableseübersicht steht jetzt hinter jeder Zeile, von wem sie
-              ist. Gleiche Gerichte bleiben zusammengefasst, damit es am Telefon
-              kurz bleibt: „3× Hawaii – Erim, Ayman 2×“.
+              Im Account-Fenster wechselst du zwischen Sonne und Mond. Der
+              Regler bestimmt, wie stark das Glas durchscheint;
+              „Transparenz aus“ macht alles deckend wie früher. Die Ansicht
+              hängt an deinem Namen, genau wie die Favoriten.
             </p>
           </div>
         </div>
