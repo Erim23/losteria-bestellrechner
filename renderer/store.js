@@ -245,8 +245,6 @@ export function subscribe({ onShared, onItems, onError }) {
         discountActive: !!d.discountActive,
         marksTotal: Number(d.marksTotal) || 0,
         marksByUid: d.marksByUid && typeof d.marksByUid === 'object' ? d.marksByUid : {},
-        // Ergebnisse des Glücksrads (wer ruft an, wer holt ab)
-        draw: d.draw && typeof d.draw === 'object' ? d.draw : {},
         // Anruf erledigt? { at, name, by } – null, solange niemand bestellt hat
         ordered: d.ordered && typeof d.ordered === 'object' ? d.ordered : null,
         // Abholzeitpunkt in Millisekunden seit 1970; 0 = keiner gesetzt

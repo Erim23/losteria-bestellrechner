@@ -1474,8 +1474,8 @@ body.searching .cat-nav {
   color: #fff;
 }
 
-/* ---- Glücksrad ---- */
-.wheel-btn {
+/* ---- Knöpfe in der Kopfzeile ---- */
+.head-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1489,13 +1489,21 @@ body.searching .cat-nav {
   cursor: pointer;
   transition: background 0.15s ease, transform 0.15s ease;
 }
-.wheel-btn:hover {
+.head-btn:hover {
   background: rgba(255, 255, 255, 0.25);
-  transform: rotate(25deg);
+}
+.head-btn:active {
+  transform: scale(0.94);
+}
+/* Account-Knopf bleibt sichtbar hervorgehoben, solange das Fenster offen ist */
+.account-btn.is-on {
+  background: #fff;
+  color: var(--primary-dark);
+  border-color: #fff;
 }
 
-/* Ergebnis-Anzeige in der Bestellrunden-Leiste */
-.draw-chip {
+/* Hinweis in der Bestellrunden-Leiste (z. B. "bestellt 12:30") */
+.info-chip {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -1506,161 +1514,125 @@ body.searching .cat-nav {
   font-size: 12.5px;
   font-weight: 600;
   white-space: nowrap;
-  cursor: pointer;
 }
-.draw-chip:hover {
+
+/* ---- Account-Fenster: schwebt unter dem Knopf oben rechts ---- */
+.account-panel {
+  position: fixed;
+  top: 62px; /* Rückfallwert – gesetzt wird er beim Öffnen aus der Kopfhöhe */
+  right: 12px;
+  z-index: 60;
+  width: 288px;
+  max-width: calc(100vw - 24px);
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--paper);
+  box-shadow: 0 18px 44px rgba(60, 45, 25, 0.26);
+  animation: account-auf 0.16s ease-out;
+}
+@keyframes account-auf {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.account-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.account-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
   background: var(--primary);
   color: #fff;
+  font-size: 17px;
+  font-weight: 700;
 }
-
-.wheel-dialog {
-  max-width: 460px;
-  text-align: center;
-}
-
-/* Anrufen / Abholen */
-.mode-row {
-  display: flex;
-  gap: 10px;
-  margin-bottom: 16px;
-}
-.mode-box {
+.account-ident {
+  min-width: 0;
   flex: 1;
-  padding: 12px 8px;
-  border: 2px solid var(--line);
-  background: var(--paper);
+}
+.account-hello {
+  font-size: 11.5px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+.account-name {
+  font-size: 16px;
+  font-weight: 700;
   color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.account-close {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: none;
+  color: var(--muted);
+  font-size: 22px;
+  line-height: 1;
+  font-family: inherit;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.account-close:hover {
+  background: var(--cream-2);
+  color: var(--ink);
+}
+
+.account-action {
+  width: 100%;
+  margin-top: 14px;
+  padding: 11px;
+  border: 1px solid var(--line);
   border-radius: 12px;
-  font-size: 15px;
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 14.5px;
   font-weight: 600;
   font-family: inherit;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: background 0.15s ease, border-color 0.15s ease;
 }
-.mode-box:hover {
-  border-color: var(--primary);
-}
-.mode-box.is-active {
+.account-action:hover {
   background: var(--primary);
   border-color: var(--primary);
   color: #fff;
 }
 
-/* Rad mit Zeiger */
-.wheel-stage {
-  position: relative;
-  width: min(78vw, 300px);
-  margin: 0 auto 14px;
-  aspect-ratio: 1;
-}
-.wheel-pointer {
-  position: absolute;
-  top: -4px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 0;
-  height: 0;
-  border-left: 13px solid transparent;
-  border-right: 13px solid transparent;
-  border-top: 22px solid var(--ink);
-  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.3));
-  z-index: 2;
-}
-.wheel-svg {
-  width: 100%;
-  height: 100%;
-  border-radius: 50%;
-  box-shadow: var(--shadow);
-  transform: rotate(0deg);
-  transition: transform 4s cubic-bezier(0.17, 0.67, 0.16, 1);
-}
-.wheel-svg text {
-  font-family: "Segoe UI", system-ui, sans-serif;
-  font-weight: 600;
-  font-size: 9px;
-}
-
-.wheel-spin {
-  width: 100%;
-  padding: 14px;
-  font-size: 16px;
-}
-.wheel-spin:disabled {
-  background: var(--line);
+.account-hint {
+  margin: 12px 0 0;
+  font-size: 12.5px;
+  line-height: 1.45;
   color: var(--muted);
-  cursor: not-allowed;
 }
 
-.wheel-result {
-  margin: 4px 0 14px;
-  padding: 14px;
-  border-radius: 12px;
-  background: var(--primary-tint);
-  font-size: 17px;
-  line-height: 1.4;
-  color: var(--ink);
-}
-.wheel-result b {
-  color: var(--primary-dark);
-  font-size: 19px;
-}
-
-/* Teilnehmerauswahl */
-.people-block {
-  margin-top: 18px;
-  text-align: left;
-}
+/* Beschriftung über Eingabeblöcken – auch im Gruppen- und Notizfenster */
 .people-label {
   font-size: 13.5px;
   font-weight: 600;
   margin-bottom: 8px;
 }
-.people-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.person-chip {
-  border: 1px solid var(--line);
-  background: var(--paper);
-  color: var(--muted);
-  padding: 7px 14px;
-  border-radius: 999px;
-  font-size: 14px;
-  font-family: inherit;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
-.person-chip:hover {
-  border-color: var(--primary);
-}
-.person-chip.on {
-  background: var(--primary);
-  border-color: var(--primary);
-  color: #fff;
-}
-.people-empty {
-  font-size: 13.5px;
-  color: var(--muted);
-}
 
-/* Konfetti liegt über allem, nimmt aber keine Klicks weg */
-.confetti {
-  position: fixed;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 70;
-}
-
-/* Wer Bewegung reduziert haben möchte, bekommt eine kurze Drehung */
 @media (prefers-reduced-motion: reduce) {
-  .wheel-svg {
-    transition-duration: 0.6s;
-  }
-  .wheel-btn:hover {
-    transform: none;
+  .account-panel {
+    animation: none;
   }
 }
 
@@ -2021,18 +1993,6 @@ body.searching .cat-nav {
 }
 .order-chip::before {
   content: '📞';
-}
-
-/* Hinweis über dem Warenkorb, sobald der Anruf erledigt ist */
-.order-banner {
-  margin: 0 20px 12px;
-  padding: 9px 12px;
-  border-radius: 10px;
-  background: #fff4d6;
-  border: 1px solid #efcf87;
-  color: #6b4b00;
-  font-size: 12.5px;
-  line-height: 1.4;
 }
 
 /* Namen hinter einer zusammengefassten Zeile der Ableseübersicht */
