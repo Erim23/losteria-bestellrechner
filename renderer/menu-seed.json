@@ -8,7 +8,7 @@
     "city": "Bonn",
     "currencySymbol": "€"
   },
-  "fetchedAt": "2026-12-08T15:36:25.135Z",
+  "fetchedAt": "2026-12-10T19:47:54.055Z",
   "categories": [
     {
       "id": "6ae7b987c66f7c80e16a87c8",
@@ -2487,11 +2487,6 @@
           "id": "6ae7b96cc66f7c80e168ccb1",
           "name": "1/2 BBQ Chicken",
           "price": 18.5
-        },
-        {
-          "id": "6ae7b96cc66f7c80e168ccb2",
-          "name": "1/2 Capricciosa",
-          "price": 16.95
         },
         {
           "id": "6ae7b96cc66f7c80e168ccb3",
@@ -7290,11 +7285,6 @@
           "price": 18.5
         },
         {
-          "id": "6ae7b96ec66f7c80e168cda7",
-          "name": "1/2 Capricciosa",
-          "price": 16.95
-        },
-        {
           "id": "6ae7b96ec66f7c80e168cda8",
           "name": "1/2 Caesare e Pollo",
           "price": 18.5
@@ -8838,5 +8828,5 @@
       ]
     }
   },
-  "checkedAt": "2026-12-08T15:36:25.137Z"
+  "checkedAt": "2026-12-10T19:47:54.059Z"
 }
