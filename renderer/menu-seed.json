@@ -8,7 +8,7 @@
     "city": "Bonn",
     "currencySymbol": "€"
   },
-  "fetchedAt": "2026-12-14T21:01:35.739Z",
+  "fetchedAt": "2026-12-16T00:28:08.262Z",
   "categories": [
     {
       "id": "6ae7b987c66f7c80e16a87c8",
@@ -18,7 +18,7 @@
           "id": "6ae7b987c66f7c80e16a87c9",
           "name": "Build your own Pizza",
           "description": "Sei individuell und baue hier Deine einzigartige L'Osteria Pizza nach Deinen eigenen Wünschen! Wähle die Soße, den Käse und dann bis zu 10 Toppings deiner Wahl.",
-          "price": 11.5,
+          "price": 11.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0f244b15e6fcd81cc61_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0f244b15e6fcd81cc61_photo_medium.jpeg",
@@ -36,7 +36,7 @@
           "id": "6ae7b987c66f7c80e16a87ca",
           "name": "Build your own Salad",
           "description": "Baue dir jetzt deinen eigenen Salat. Sei individuell und baue hier Deinen einzigartigen L'Osteria Salat (basierend auf: gemischter Baby Leaf Salat, Kirschtomaten, Gurke) nach Deinen eigenen Wünschen! Wähle das Dressing und deine Lieblings-Toppings!",
-          "price": 10.95,
+          "price": 11.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66022a4214e9c002efe74d62_photo_medium.gif",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66022a4214e9c002efe74d62_photo_medium.gif",
@@ -359,7 +359,7 @@
           "id": "6ae7b987c66f7c80e16a87de",
           "name": "Insalata Burrata Caprese",
           "description": "Burrata, Kirschtomaten, Basilikum, Olio Extra Vergine",
-          "price": 11.95,
+          "price": 12.25,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0db44b15e6fcd81cbff_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0db44b15e6fcd81cbff_photo_medium.jpeg",
@@ -451,7 +451,7 @@
           "id": "6ae7b987c66f7c80e16a87e5",
           "name": "Caesare con Pollo",
           "description": "mit Hähnchenbruststreifen, Romanasalat, Knoblauch-Croûtons, ital. Hartkäse, Caesare-Dressing",
-          "price": 15.5,
+          "price": 15.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0dd44b15e6fcd81cc02_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0dd44b15e6fcd81cc02_photo_medium.jpeg",
@@ -523,7 +523,7 @@
           "id": "6ae7b987c66f7c80e16a87e9",
           "name": "Quinoa e Avocado",
           "description": "gemischter Baby-Leaf-Salat, Quinoa, Granatapfel, Rote Bete, Kirschtomaten, Avocado, Haus-Dressing",
-          "price": 13.95,
+          "price": 14.5,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0dd44b15e6fcd81cc06_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0dd44b15e6fcd81cc06_photo_medium.jpeg",
@@ -541,7 +541,7 @@
           "id": "6ae7b987c66f7c80e16a87ea",
           "name": "Campagnola",
           "description": "gemischter Baby-Leaf-Salat, Rote Bete, gebratener Ziegenkäse, Honig, Apfel, karamellisierte Walnüsse, Haus-Dressing",
-          "price": 14.95,
+          "price": 15.5,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0dd44b15e6fcd81cc09_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0dd44b15e6fcd81cc09_photo_medium.jpeg",
@@ -636,7 +636,7 @@
           "id": "6ae7b988c66f7c80e16a87f0",
           "name": "Prosciutto",
           "description": "Käse, Hinterschinken",
-          "price": 14.95,
+          "price": 15.5,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc0e_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc0e_photo_medium.jpeg",
@@ -671,7 +671,7 @@
           "id": "6ae7b988c66f7c80e16a87f2",
           "name": "Salami",
           "description": "Käse, Salami",
-          "price": 14.95,
+          "price": 15.5,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc10_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc10_photo_medium.jpeg",
@@ -688,7 +688,7 @@
           "id": "6ae7b988c66f7c80e16a87f3",
           "name": "Prosciutto e Funghi",
           "description": "Käse, Hinterschinken, frische Champignons",
-          "price": 15.95,
+          "price": 16.5,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc11_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc11_photo_medium.jpeg",
@@ -723,7 +723,7 @@
           "id": "6ae7b988c66f7c80e16a87f5",
           "name": "Rustica",
           "description": "Mozzarella, Kirschtomaten, Oliven, Zwiebeln, Oregano",
-          "price": 15.95,
+          "price": 16.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc14_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc14_photo_medium.jpeg",
@@ -740,7 +740,7 @@
           "id": "6ae7b988c66f7c80e16a87f6",
           "name": "Salsiccia Piccante",
           "description": "Mozzarella, scharfe Peperoni-Salami, Basilikum",
-          "price": 16.5,
+          "price": 16.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc17_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc17_photo_medium.jpeg",
@@ -758,7 +758,7 @@
           "id": "6ae7b988c66f7c80e16a87f7",
           "name": "Vegetariana",
           "description": "Mozzarella, gegrilltes Gemüse, frische Champignons, Rucola, Knoblauch, Oregano, Rosmarin",
-          "price": 16.5,
+          "price": 16.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc18_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc18_photo_medium.jpeg",
@@ -776,7 +776,7 @@
           "id": "6ae7b988c66f7c80e16a87f8",
           "name": "Rucola",
           "description": "Mozzarella, Rucola, ital. Hartkäse, Knoblauch",
-          "price": 15.95,
+          "price": 16.5,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc19_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc19_photo_medium.jpeg",
@@ -794,7 +794,7 @@
           "id": "6ae7b988c66f7c80e16a87f9",
           "name": "Prosciutto Crudo",
           "description": "Mozzarella, ital. luftgetrockneter Schinken",
-          "price": 17.5,
+          "price": 17.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc1b_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc1b_photo_medium.jpeg",
@@ -812,7 +812,7 @@
           "id": "6ae7b988c66f7c80e16a87fa",
           "name": "Gamberetti",
           "description": "Pizza Bianca, Käse, Shrimps, frische Tomaten, Knoblauch, Petersilie",
-          "price": 17.5,
+          "price": 17.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc1c_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc1c_photo_medium.jpeg",
@@ -829,7 +829,7 @@
           "id": "6ae7b988c66f7c80e16a87fb",
           "name": "Quattro Formaggi",
           "description": "Mozzarella, Edamer, Gorgonzola, ital. Hartkäse",
-          "price": 16.95,
+          "price": 17.5,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc1d_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc1d_photo_medium.jpeg",
@@ -997,7 +997,7 @@
           "id": "6ae7b988c66f7c80e16a8802",
           "name": "Margherita",
           "description": "Mozzarella, Basilikum",
-          "price": 11.5,
+          "price": 11.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/695d9a085e0ab12790159e0d_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/695d9a085e0ab12790159e0d_photo_medium.jpeg",
@@ -1065,7 +1065,7 @@
           "id": "6ae7b988c66f7c80e16a8806",
           "name": "Hawaii",
           "description": "Käse, Hinterschinken, Ananas",
-          "price": 15.95,
+          "price": 16.5,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc0d_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0df44b15e6fcd81cc0d_photo_medium.jpeg",
@@ -1504,7 +1504,7 @@
           "id": "6ae7b988c66f7c80e16a8822",
           "name": "Spaghetti-Eis",
           "description": "Vanille-Eiscreme, wahlweise mit Erdbeersauce und weißen Schokostreuseln oder Pistaziencreme und gehackten Pistazien",
-          "price": 6.5,
+          "price": 6.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0ea44b15e6fcd81cc38_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0ea44b15e6fcd81cc38_photo_medium.jpeg",
@@ -1518,7 +1518,7 @@
           "id": "6ae7b988c66f7c80e16a8823",
           "name": "Panna Cotta",
           "description": "mit frischen Erdbeeren und Erdbeersauce",
-          "price": 6.5,
+          "price": 6.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0ea44b15e6fcd81cc3a_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0ea44b15e6fcd81cc3a_photo_medium.jpeg",
@@ -1748,7 +1748,7 @@
           "id": "6ae7b988c66f7c80e16a8836",
           "name": "Tralcetto Bianco 0.0 % 0,75l",
           "description": "entalkoholisierter Weißwein, keine Abgabe an unter 16 Jährige\n(Cantina Zaccagnini, Abruzzen) frisch, fruchtig, gelber Apfel, Zitrusfrüchte, Blütennoten",
-          "price": 24.95,
+          "price": 14.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/6ae215b04cf415a4c620cf8b_photo_thumb.png",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/6ae215b04cf415a4c620cf8b_photo_medium.png",
@@ -1762,7 +1762,7 @@
           "id": "6ae7b988c66f7c80e16a8837",
           "name": "Tralcetto Spumante 0.0 % 0,75l",
           "description": "entalkoholisierter Schaumwein, keine Abgabe an unter 16 Jährige\n(Cantina Zaccagnini, Abruzzen) frisch, fruchtig, gelbe Früchte, Zitrusfrüchte, florale Noten",
-          "price": 29.95,
+          "price": 14.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/6ae215b976905161a9891d5a_photo_thumb.png",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/6ae215b976905161a9891d5a_photo_medium.png",
@@ -1782,7 +1782,7 @@
           "id": "6ae7b988c66f7c80e16a883b",
           "name": "Valdo Prosecco Spumante 0,75l",
           "description": "Schaumwein Etchietta Nera DOC extra dry, 11,0% vol., keine Abgabe an unter 16-Jährige",
-          "price": 14.9,
+          "price": 14.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0f044b15e6fcd81cc5b_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0f044b15e6fcd81cc5b_photo_medium.jpeg",
@@ -1796,7 +1796,7 @@
           "id": "6ae7b988c66f7c80e16a883c",
           "name": "Primitivo Puglia IGT L'Osteria 0,75l",
           "description": "Rotwein aus der Region Apulien, 13% vol., keine Abgabe an unter 16-Jährige",
-          "price": 9.9,
+          "price": 12.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0f044b15e6fcd81cc5e_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0f044b15e6fcd81cc5e_photo_medium.jpeg",
@@ -1810,7 +1810,7 @@
           "id": "6ae7b988c66f7c80e16a883d",
           "name": "Primitivo Rosé IGT 0,75l",
           "description": "Roséwein aus Italien, 12% vol., keine Abgabe an unter 16-Jährige",
-          "price": 9.9,
+          "price": 12.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/66bed0f044b15e6fcd81cc5f_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/66bed0f044b15e6fcd81cc5f_photo_medium.jpeg",
@@ -1824,7 +1824,7 @@
           "id": "6ae7b988c66f7c80e16a883e",
           "name": "Pinot Grigio delle Venezie DOC",
           "description": "Weißwein, 12 % Alkoholgehalt, nicht an Personen unter 16 Jahren verkauft",
-          "price": 19.95,
+          "price": 12.95,
           "image": {
             "thumb": "https://storage.googleapis.com/smoothr-images-prod/695e83c764b0a5c7725215af_photo_thumb.jpeg",
             "medium": "https://storage.googleapis.com/smoothr-images-prod/695e83c764b0a5c7725215af_photo_medium.jpeg",
@@ -1988,45 +1988,6 @@
     }
   ],
   "optionGroups": {
-    "6ae7b96ac66f7c80e168cb15": {
-      "id": "6ae7b96ac66f7c80e168cb15",
-      "name": "Bitte folgende Zutat weglassen (Pollo Italiana).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168cb16",
-          "name": "ohne Hähnchenbruststreifen gebraten",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cb17",
-          "name": "ohne Italienischer Hartkäse",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cb18",
-          "name": "ohne Kirschtomaten",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cb19",
-          "name": "ohne Pfeffer",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cb1a",
-          "name": "ohne Mini Büffel Mozzarella",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cb1b",
-          "name": "ohne Zitronenvinaigrette",
-          "price": 0
-        }
-      ]
-    },
     "6ae7b96ac66f7c80e168cb1c": {
       "id": "6ae7b96ac66f7c80e168cb1c",
       "name": "Bitte folgende Zutat weglassen (Insalata Caesare).",
@@ -2046,35 +2007,6 @@
         },
         {
           "id": "6ae7b96ac66f7c80e168cb1f",
-          "name": "ohne Pfeffer",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168cb10": {
-      "id": "6ae7b96ac66f7c80e168cb10",
-      "name": "Bitte folgende Zutat weglassen (Insalata Quinoa Avocado).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168cb11",
-          "name": "ohne Avocado",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cb12",
-          "name": "ohne Kirschtomaten",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cb13",
-          "name": "ohne Rote Bete",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cb14",
           "name": "ohne Pfeffer",
           "price": 0
         }
@@ -2134,6 +2066,74 @@
         {
           "id": "6ae7b96bc66f7c80e168cb29",
           "name": "ohne Walnüsse",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168cb15": {
+      "id": "6ae7b96ac66f7c80e168cb15",
+      "name": "Bitte folgende Zutat weglassen (Pollo Italiana).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168cb16",
+          "name": "ohne Hähnchenbruststreifen gebraten",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cb17",
+          "name": "ohne Italienischer Hartkäse",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cb18",
+          "name": "ohne Kirschtomaten",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cb19",
+          "name": "ohne Pfeffer",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cb1a",
+          "name": "ohne Mini Büffel Mozzarella",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cb1b",
+          "name": "ohne Zitronenvinaigrette",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168cb10": {
+      "id": "6ae7b96ac66f7c80e168cb10",
+      "name": "Bitte folgende Zutat weglassen (Insalata Quinoa Avocado).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168cb11",
+          "name": "ohne Avocado",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cb12",
+          "name": "ohne Kirschtomaten",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cb13",
+          "name": "ohne Rote Bete",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cb14",
+          "name": "ohne Pfeffer",
           "price": 0
         }
       ]
@@ -2283,12 +2283,12 @@
         {
           "id": "6ae7b96cc66f7c80e168cc0c",
           "name": "Hähnchenbruststreifen frittiert",
-          "price": 4
+          "price": 4.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc0d",
           "name": "Hähnchenbruststreifen gebraten",
-          "price": 4
+          "price": 4.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc0e",
@@ -2298,7 +2298,7 @@
         {
           "id": "6ae7b96cc66f7c80e168cc0f",
           "name": "Rinderfiletstreifen",
-          "price": 6.5
+          "price": 7
         },
         {
           "id": "6ae7b96cc66f7c80e168cc10",
@@ -2308,7 +2308,7 @@
         {
           "id": "6ae7b96cc66f7c80e168cc13",
           "name": "Garnelen",
-          "price": 5
+          "price": 5.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc14",
@@ -2323,7 +2323,7 @@
         {
           "id": "6ae7b96cc66f7c80e168cc17",
           "name": "Thunfisch",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc19",
@@ -2418,7 +2418,7 @@
         {
           "id": "6ae7b96cc66f7c80e168cc2e",
           "name": "Mini Büffel Mozzarella",
-          "price": 3.5
+          "price": 4
         }
       ]
     },
@@ -2446,7 +2446,7 @@
         {
           "id": "6ae7b96cc66f7c80e168cca9",
           "name": "1/2 Margherita",
-          "price": 11.5
+          "price": 11.95
         },
         {
           "id": "6ae7b96cc66f7c80e168ccaa",
@@ -2461,22 +2461,22 @@
         {
           "id": "6ae7b96cc66f7c80e168ccac",
           "name": "1/2 Rustica",
-          "price": 15.95
+          "price": 16.95
         },
         {
           "id": "6ae7b96cc66f7c80e168ccad",
           "name": "1/2 Vegetariana",
-          "price": 16.5
+          "price": 16.95
         },
         {
           "id": "6ae7b96cc66f7c80e168ccae",
           "name": "1/2 Salami",
-          "price": 14.95
+          "price": 15.5
         },
         {
           "id": "6ae7b96cc66f7c80e168ccaf",
           "name": "1/2 Prosciutto e Funghi",
-          "price": 15.95
+          "price": 16.5
         },
         {
           "id": "6ae7b96cc66f7c80e168ccb0",
@@ -2506,7 +2506,7 @@
         {
           "id": "6ae7b96cc66f7c80e168ccb6",
           "name": "1/2 Gamberetti",
-          "price": 17.5
+          "price": 17.95
         },
         {
           "id": "6ae7b96cc66f7c80e168ccb7",
@@ -2521,17 +2521,17 @@
         {
           "id": "6ae7b96cc66f7c80e168ccb9",
           "name": "1/2 Prosciutto Crudo",
-          "price": 17.5
+          "price": 17.95
         },
         {
           "id": "6ae7b96cc66f7c80e168ccba",
           "name": "1/2 Quattro Formaggi",
-          "price": 16.95
+          "price": 17.5
         },
         {
           "id": "6ae7b96cc66f7c80e168ccbb",
           "name": "1/2 Rucola",
-          "price": 15.95
+          "price": 16.5
         },
         {
           "id": "6ae7b96cc66f7c80e168ccbc",
@@ -2541,7 +2541,7 @@
         {
           "id": "6ae7b96cc66f7c80e168ccbd",
           "name": "1/2 Salsiccia Piccante",
-          "price": 16.5
+          "price": 16.95
         },
         {
           "id": "6ae7b96cc66f7c80e168ccbe",
@@ -2551,17 +2551,17 @@
         {
           "id": "6ae7b96cc66f7c80e168ccbf",
           "name": "1/2 Hawaii",
-          "price": 15.95
+          "price": 16.5
         },
         {
           "id": "6ae7b96cc66f7c80e168ccc0",
           "name": "1/2 Prosciutto e Funghi",
-          "price": 15.95
+          "price": 16.5
         },
         {
           "id": "6ae7b96cc66f7c80e168ccc1",
           "name": "1/2 Prosciutto",
-          "price": 14.95
+          "price": 15.5
         }
       ]
     },
@@ -2720,7 +2720,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cb6f",
           "name": "Hähnchenbruststreifen frittiert",
-          "price": 4
+          "price": 4.5
         },
         {
           "id": "6ae7b96bc66f7c80e168cb71",
@@ -2760,7 +2760,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cb79",
           "name": "Thunfisch",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96bc66f7c80e168cb7a",
@@ -2785,7 +2785,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cb7e",
           "name": "Ananas",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96bc66f7c80e168cb7f",
@@ -2905,7 +2905,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cb97",
           "name": "Mini Büffel Mozzarella",
-          "price": 3.5
+          "price": 4
         },
         {
           "id": "6ae7b96bc66f7c80e168cb98",
@@ -2919,179 +2919,6 @@
         }
       ]
     },
-    "6ae7b96bc66f7c80e168cb9a": {
-      "id": "6ae7b96bc66f7c80e168cb9a",
-      "name": "Pizza BYO Käse AG.",
-      "min": 1,
-      "max": 1,
-      "multiple": false,
-      "options": [
-        {
-          "id": "6ae7b96bc66f7c80e168cb9b",
-          "name": "Edamer",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cb9c",
-          "name": "Mozzarella Würfel 180g",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cb9d",
-          "name": "Veganer Pizzaschmelz",
-          "price": 1
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cb9e",
-          "name": "ohne Käse",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96bc66f7c80e168cbcd": {
-      "id": "6ae7b96bc66f7c80e168cbcd",
-      "name": "Salat BYO Topping AG cor.",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96bc66f7c80e168cbcf",
-          "name": "Hähnchenbruststreifen gebraten",
-          "price": 4
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbd1",
-          "name": "Prosciutto Crudo",
-          "price": 5
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbd2",
-          "name": "Rinderfiletstreifen",
-          "price": 5
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbd4",
-          "name": "Garnelen",
-          "price": 5
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbd5",
-          "name": "Sardellen",
-          "price": 1.75
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbd7",
-          "name": "Thunfisch",
-          "price": 2
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbd9",
-          "name": "Italienischer Hartkäse",
-          "price": 2
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbdc",
-          "name": "Ziegenkäse",
-          "price": 3
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbdd",
-          "name": "Veganer Pizzaschmelz",
-          "price": 3
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbde",
-          "name": "Vegane Streifen",
-          "price": 4
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbe0",
-          "name": "Apfelwürfel",
-          "price": 0.75
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbe1",
-          "name": "Artischocken",
-          "price": 1.25
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbe2",
-          "name": "Avocado",
-          "price": 2.5
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbe3",
-          "name": "Basilikum",
-          "price": 0.5
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbe6",
-          "name": "Gurken-Radieschen-Mix",
-          "price": 0.75
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbe7",
-          "name": "Halb getrocknete Kirschtomaten",
-          "price": 4
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbe8",
-          "name": "Kapern",
-          "price": 1
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbe9",
-          "name": "Kirschtomaten",
-          "price": 2.5
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbea",
-          "name": "Mais",
-          "price": 1
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbeb",
-          "name": "Oliven schwarz ohne Stein",
-          "price": 1.25
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbed",
-          "name": "Peperoni",
-          "price": 1.25
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbee",
-          "name": "Rote Bete",
-          "price": 2
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbef",
-          "name": "Rucola",
-          "price": 2.75
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbf1",
-          "name": "Rote Zwiebeln",
-          "price": 1.25
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbf3",
-          "name": "Pfeffer",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96bc66f7c80e168cbfb",
-          "name": "Burrata",
-          "price": 5
-        },
-        {
-          "id": "6ae7b96cc66f7c80e168cc0a",
-          "name": "Mini Büffel Mozzarella",
-          "price": 3.5
-        }
-      ]
-    },
     "6ae7b96cc66f7c80e168cc79": {
       "id": "6ae7b96cc66f7c80e168cc79",
       "name": "Salat : Möchtest du Toppings drauf?.",
@@ -3102,17 +2929,17 @@
         {
           "id": "6ae7b96cc66f7c80e168cc7b",
           "name": "Hähnchenbruststreifen gebraten",
-          "price": 4
+          "price": 4.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc7d",
           "name": "Rinderfiletstreifen",
-          "price": 6.5
+          "price": 7
         },
         {
           "id": "6ae7b96cc66f7c80e168cc7f",
           "name": "Garnelen",
-          "price": 5
+          "price": 5.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc80",
@@ -3122,7 +2949,7 @@
         {
           "id": "6ae7b96cc66f7c80e168cc82",
           "name": "Thunfisch",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc84",
@@ -3227,7 +3054,7 @@
         {
           "id": "6ae7b96cc66f7c80e168cc9f",
           "name": "Mini Büffel Mozzarella",
-          "price": 3.5
+          "price": 4
         },
         {
           "id": "6ae7b96cc66f7c80e168cca0",
@@ -3243,6 +3070,179 @@
           "id": "6b046392f5c98c883c68bfa3",
           "name": "Gegrilltes Gemüse",
           "price": 3
+        }
+      ]
+    },
+    "6ae7b96bc66f7c80e168cbcd": {
+      "id": "6ae7b96bc66f7c80e168cbcd",
+      "name": "Salat BYO Topping AG cor.",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96bc66f7c80e168cbcf",
+          "name": "Hähnchenbruststreifen gebraten",
+          "price": 4.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbd1",
+          "name": "Prosciutto Crudo",
+          "price": 5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbd2",
+          "name": "Rinderfiletstreifen",
+          "price": 7
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbd4",
+          "name": "Garnelen",
+          "price": 5.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbd5",
+          "name": "Sardellen",
+          "price": 2
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbd7",
+          "name": "Thunfisch",
+          "price": 2.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbd9",
+          "name": "Italienischer Hartkäse",
+          "price": 2
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbdc",
+          "name": "Ziegenkäse",
+          "price": 3.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbdd",
+          "name": "Veganer Pizzaschmelz",
+          "price": 3
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbde",
+          "name": "Vegane Streifen",
+          "price": 4
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbe0",
+          "name": "Apfelwürfel",
+          "price": 0.75
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbe1",
+          "name": "Artischocken",
+          "price": 1.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbe2",
+          "name": "Avocado",
+          "price": 2.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbe3",
+          "name": "Basilikum",
+          "price": 0.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbe6",
+          "name": "Gurken-Radieschen-Mix",
+          "price": 0.75
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbe7",
+          "name": "Halb getrocknete Kirschtomaten",
+          "price": 4
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbe8",
+          "name": "Kapern",
+          "price": 1
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbe9",
+          "name": "Kirschtomaten",
+          "price": 2.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbea",
+          "name": "Mais",
+          "price": 1.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbeb",
+          "name": "Oliven schwarz ohne Stein",
+          "price": 1.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbed",
+          "name": "Peperoni",
+          "price": 1.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbee",
+          "name": "Rote Bete",
+          "price": 2
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbef",
+          "name": "Rucola",
+          "price": 2.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbf1",
+          "name": "Rote Zwiebeln",
+          "price": 1.5
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbf3",
+          "name": "Pfeffer",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cbfb",
+          "name": "Burrata",
+          "price": 5
+        },
+        {
+          "id": "6ae7b96cc66f7c80e168cc0a",
+          "name": "Mini Büffel Mozzarella",
+          "price": 4
+        }
+      ]
+    },
+    "6ae7b96bc66f7c80e168cb9a": {
+      "id": "6ae7b96bc66f7c80e168cb9a",
+      "name": "Pizza BYO Käse AG.",
+      "min": 1,
+      "max": 1,
+      "multiple": false,
+      "options": [
+        {
+          "id": "6ae7b96bc66f7c80e168cb9b",
+          "name": "Edamer",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cb9c",
+          "name": "Mozzarella Würfel 180g",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cb9d",
+          "name": "Veganer Pizzaschmelz",
+          "price": 1
+        },
+        {
+          "id": "6ae7b96bc66f7c80e168cb9e",
+          "name": "ohne Käse",
+          "price": 0
         }
       ]
     },
@@ -3349,67 +3349,6 @@
         }
       ]
     },
-    "6ae7b96ec66f7c80e168cdb7": {
-      "id": "6ae7b96ec66f7c80e168cdb7",
-      "name": "Pop up BBQ Chicken.",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ec66f7c80e168cdb8",
-          "name": "Mais",
-          "price": 1.5
-        }
-      ]
-    },
-    "6ae7b96ec66f7c80e168cdbd": {
-      "id": "6ae7b96ec66f7c80e168cdbd",
-      "name": "Pop up Prosciutto e Funghi.",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ec66f7c80e168cdbe",
-          "name": "Mais",
-          "price": 1.5
-        },
-        {
-          "id": "6ae7b96ec66f7c80e168cdbf",
-          "name": "Salami",
-          "price": 2.5
-        }
-      ]
-    },
-    "6ae7b96ec66f7c80e168cdbb": {
-      "id": "6ae7b96ec66f7c80e168cdbb",
-      "name": "Pop up Quattro Formaggi.",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ec66f7c80e168cdbc",
-          "name": "Gegrilltes Gemüse",
-          "price": 3
-        }
-      ]
-    },
-    "6ae7b96ec66f7c80e168cdb9": {
-      "id": "6ae7b96ec66f7c80e168cdb9",
-      "name": "Pop up Vegetariana.",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ec66f7c80e168cdba",
-          "name": "Halb getrocknete Kirschtomaten",
-          "price": 4
-        }
-      ]
-    },
     "6ae7b96ec66f7c80e168cdc2": {
       "id": "6ae7b96ec66f7c80e168cdc2",
       "name": "Pop up Rucola.",
@@ -3436,6 +3375,67 @@
           "id": "6ae7b96ec66f7c80e168cdc6",
           "name": "Prosciutto Crudo",
           "price": 5
+        }
+      ]
+    },
+    "6ae7b96ec66f7c80e168cdbd": {
+      "id": "6ae7b96ec66f7c80e168cdbd",
+      "name": "Pop up Prosciutto e Funghi.",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ec66f7c80e168cdbe",
+          "name": "Mais",
+          "price": 1.5
+        },
+        {
+          "id": "6ae7b96ec66f7c80e168cdbf",
+          "name": "Salami",
+          "price": 2.5
+        }
+      ]
+    },
+    "6ae7b96ec66f7c80e168cdb9": {
+      "id": "6ae7b96ec66f7c80e168cdb9",
+      "name": "Pop up Vegetariana.",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ec66f7c80e168cdba",
+          "name": "Halb getrocknete Kirschtomaten",
+          "price": 4
+        }
+      ]
+    },
+    "6ae7b96ec66f7c80e168cdbb": {
+      "id": "6ae7b96ec66f7c80e168cdbb",
+      "name": "Pop up Quattro Formaggi.",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ec66f7c80e168cdbc",
+          "name": "Gegrilltes Gemüse",
+          "price": 3
+        }
+      ]
+    },
+    "6ae7b96ec66f7c80e168cdb7": {
+      "id": "6ae7b96ec66f7c80e168cdb7",
+      "name": "Pop up BBQ Chicken.",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ec66f7c80e168cdb8",
+          "name": "Mais",
+          "price": 1.5
         }
       ]
     },
@@ -3491,7 +3491,7 @@
         {
           "id": "6ae7b96ec66f7c80e168ce47",
           "name": "Garnelen",
-          "price": 5
+          "price": 5.5
         }
       ]
     },
@@ -3553,7 +3553,7 @@
         {
           "id": "6ae7b96cc66f7c80e168cc46",
           "name": "Hähnchenbruststreifen frittiert",
-          "price": 4
+          "price": 4.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc48",
@@ -3583,17 +3583,17 @@
         {
           "id": "6ae7b96cc66f7c80e168cc51",
           "name": "Sardellen",
-          "price": 1.75
+          "price": 2
         },
         {
           "id": "6ae7b96cc66f7c80e168cc52",
           "name": "Shrimps",
-          "price": 3.5
+          "price": 5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc53",
           "name": "Thunfisch",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc54",
@@ -3623,17 +3623,17 @@
         {
           "id": "6ae7b96cc66f7c80e168cc5a",
           "name": "Ananas",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc5b",
           "name": "Artischocken",
-          "price": 1.25
+          "price": 1.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc5c",
           "name": "Frische Champignons",
-          "price": 1.75
+          "price": 2
         },
         {
           "id": "6ae7b96cc66f7c80e168cc5e",
@@ -3653,32 +3653,32 @@
         {
           "id": "6ae7b96cc66f7c80e168cc61",
           "name": "Mais",
-          "price": 1
+          "price": 1.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc62",
           "name": "Oliven schwarz ohne Stein",
-          "price": 1.25
+          "price": 1.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc63",
           "name": "Paprika",
-          "price": 1.75
+          "price": 2
         },
         {
           "id": "6ae7b96cc66f7c80e168cc64",
           "name": "Peperoni",
-          "price": 1.25
+          "price": 1.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc65",
           "name": "Spinat",
-          "price": 1.25
+          "price": 1.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc66",
           "name": "Rote Zwiebeln",
-          "price": 1.25
+          "price": 1.5
         },
         {
           "id": "6ae7b96cc66f7c80e168cc72",
@@ -3713,7 +3713,50 @@
         {
           "id": "6ae7b96cc66f7c80e168cc78",
           "name": "Mini Büffel Mozzarella",
-          "price": 3.5
+          "price": 4
+        }
+      ]
+    },
+    "6ae7b969c66f7c80e168c9a7": {
+      "id": "6ae7b969c66f7c80e168c9a7",
+      "name": "Bitte folgende Zutat weglassen (Rigatoni Gorgonzola).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b969c66f7c80e168c9a8",
+          "name": "ohne Italienischer Hartkäse",
+          "price": 0
+        },
+        {
+          "id": "6ae7b969c66f7c80e168c9a9",
+          "name": "ohne Petersilie",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b969c66f7c80e168c9aa": {
+      "id": "6ae7b969c66f7c80e168c9aa",
+      "name": "Bitte folgende Zutat weglassen (Insalata Caprino e Fragole)",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b969c66f7c80e168c9ab",
+          "name": "Kirschtomaten",
+          "price": 0
+        },
+        {
+          "id": "6ae7b969c66f7c80e168c9ac",
+          "name": "Pinienkerne",
+          "price": 0
+        },
+        {
+          "id": "6ae7b969c66f7c80e168c9ad",
+          "name": "Haus-Dressing",
+          "price": 0
         }
       ]
     },
@@ -3776,45 +3819,46 @@
         }
       ]
     },
-    "6ae7b969c66f7c80e168c9aa": {
-      "id": "6ae7b969c66f7c80e168c9aa",
-      "name": "Bitte folgende Zutat weglassen (Insalata Caprino e Fragole)",
+    "6ae7b96ac66f7c80e168c9c2": {
+      "id": "6ae7b96ac66f7c80e168c9c2",
+      "name": "Bitte folgende Zutat weglassen (BBQ Chicken).",
       "min": 0,
       "max": 999,
       "multiple": true,
       "options": [
         {
-          "id": "6ae7b969c66f7c80e168c9ab",
-          "name": "Kirschtomaten",
+          "id": "6ae7b96ac66f7c80e168c9c3",
+          "name": "ohne Hähnchenbruststreifen frittiert",
           "price": 0
         },
         {
-          "id": "6ae7b969c66f7c80e168c9ac",
-          "name": "Pinienkerne",
+          "id": "6ae7b96ac66f7c80e168c9c4",
+          "name": "ohne Mozzarella Würfel",
           "price": 0
         },
         {
-          "id": "6ae7b969c66f7c80e168c9ad",
-          "name": "Haus-Dressing",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b969c66f7c80e168c9a7": {
-      "id": "6ae7b969c66f7c80e168c9a7",
-      "name": "Bitte folgende Zutat weglassen (Rigatoni Gorgonzola).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b969c66f7c80e168c9a8",
-          "name": "ohne Italienischer Hartkäse",
+          "id": "6ae7b96ac66f7c80e168c9c5",
+          "name": "ohne  Paprika",
           "price": 0
         },
         {
-          "id": "6ae7b969c66f7c80e168c9a9",
-          "name": "ohne Petersilie",
+          "id": "6ae7b96ac66f7c80e168c9c6",
+          "name": "ohne  Rote Zwiebeln",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9c7",
+          "name": "ohne  scharfes Öl",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9c8",
+          "name": "ohne  BBQ-Sauce",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9c9",
+          "name": "ohne Friggione",
           "price": 0
         }
       ]
@@ -3868,84 +3912,215 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168c9c2": {
-      "id": "6ae7b96ac66f7c80e168c9c2",
-      "name": "Bitte folgende Zutat weglassen (BBQ Chicken).",
+    "6ae7b96ac66f7c80e168ca1b": {
+      "id": "6ae7b96ac66f7c80e168ca1b",
+      "name": "Bitte folgende Zutat weglassen (Vegetariana).",
       "min": 0,
       "max": 999,
       "multiple": true,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168c9c3",
-          "name": "ohne Hähnchenbruststreifen frittiert",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9c4",
+          "id": "6ae7b96ac66f7c80e168ca1c",
           "name": "ohne Mozzarella Würfel",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168c9c5",
-          "name": "ohne  Paprika",
+          "id": "6ae7b96ac66f7c80e168ca1d",
+          "name": "ohne Frische Champignons",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168c9c6",
-          "name": "ohne  Rote Zwiebeln",
+          "id": "6ae7b96ac66f7c80e168ca1e",
+          "name": "ohne Gegrilltes Gemüse",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168c9c7",
-          "name": "ohne  scharfes Öl",
+          "id": "6ae7b96ac66f7c80e168ca1f",
+          "name": "ohne Rucola",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168c9c8",
-          "name": "ohne  BBQ-Sauce",
+          "id": "6ae7b96ac66f7c80e168ca20",
+          "name": "ohne Knoblauchöl",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168c9c9",
-          "name": "ohne Friggione",
+          "id": "6ae7b96ac66f7c80e168ca21",
+          "name": "ohne Tomatensauce",
           "price": 0
         }
       ]
     },
-    "6ae7b96ac66f7c80e168c9ca": {
-      "id": "6ae7b96ac66f7c80e168c9ca",
-      "name": "Bitte folgende Zutat weglassen (Capricciosa).",
+    "6ae7b96ac66f7c80e168ca13": {
+      "id": "6ae7b96ac66f7c80e168ca13",
+      "name": "Bitte folgende Zutat weglassen (Rustica).",
       "min": 0,
       "max": 999,
       "multiple": true,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168c9cb",
-          "name": "ohne Hinterschinken",
+          "id": "6ae7b96ac66f7c80e168ca14",
+          "name": "ohne Mozzarella Würfel",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168c9cc",
-          "name": "ohne Edamer gewürfelt",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9cd",
-          "name": "ohne Artischocken",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9ce",
-          "name": "ohne Frische Champignons",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9cf",
+          "id": "6ae7b96ac66f7c80e168ca15",
           "name": "ohne Oliven schwarz ohne Stein",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168c9d0",
+          "id": "6ae7b96ac66f7c80e168ca16",
+          "name": "ohne Tomate",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca17",
+          "name": "ohne Rote Zwiebeln",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca18",
+          "name": "ohne Oregano",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca19",
+          "name": "ohne scharfes Öl",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca1a",
+          "name": "ohne Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168ca09": {
+      "id": "6ae7b96ac66f7c80e168ca09",
+      "name": "Bitte folgende Zutat weglassen (Parmigiana).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168ca0a",
+          "name": "ohne Mozzarella Würfel",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca0b",
+          "name": "ohne Kirschtomaten",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca0c",
+          "name": "ohne Tomatensauce",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca0d",
+          "name": "Ohne Italienischer Hartkäse",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168c9fb": {
+      "id": "6ae7b96ac66f7c80e168c9fb",
+      "name": "Bitte folgende Zutat weglassen (Caprese).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168c9fc",
+          "name": "ohne Mozzarella Würfel",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9fd",
+          "name": "ohne Mozzarella Scheiben",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9fe",
+          "name": "ohne Basilikum",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9ff",
+          "name": "ohne  Kirschtomaten",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca00",
+          "name": "ohne Olivenöl",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca01",
+          "name": "ohne  Pfeffer",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca02",
+          "name": "ohne  Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168c9e4": {
+      "id": "6ae7b96ac66f7c80e168c9e4",
+      "name": "Bitte folgende Zutat weglassen (Quattro Formaggi).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168c9e5",
+          "name": "ohne Edamer",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9e6",
+          "name": "ohne Mozzarella Würfel",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9e7",
+          "name": "ohne Gorgonzola",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9e8",
+          "name": "ohne Italienischer Hartkäse",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9e9",
+          "name": "ohne Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168c9e0": {
+      "id": "6ae7b96ac66f7c80e168c9e0",
+      "name": "Bitte folgende Zutat weglassen (Prosciutto Crudo).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168c9e1",
+          "name": "ohne Prosciutto Crudo",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9e2",
+          "name": "ohne Mozzarella Würfel",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9e3",
           "name": "ohne Tomatensauce",
           "price": 0
         }
@@ -4000,98 +4175,6 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168c9da": {
-      "id": "6ae7b96ac66f7c80e168c9da",
-      "name": "Bitte folgende Zutat weglassen (Nduja Calabrese).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168c9db",
-          "name": "ohne Nduja",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9dc",
-          "name": "ohne Mozzarella Würfel",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9dd",
-          "name": "ohne halb getrocknete Kirschtomaten",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9de",
-          "name": "ohne Rucola",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9df",
-          "name": "ohne  Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168c9e0": {
-      "id": "6ae7b96ac66f7c80e168c9e0",
-      "name": "Bitte folgende Zutat weglassen (Prosciutto Crudo).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168c9e1",
-          "name": "ohne Prosciutto Crudo",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9e2",
-          "name": "ohne Mozzarella Würfel",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9e3",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168c9e4": {
-      "id": "6ae7b96ac66f7c80e168c9e4",
-      "name": "Bitte folgende Zutat weglassen (Quattro Formaggi).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168c9e5",
-          "name": "ohne Edamer",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9e6",
-          "name": "ohne Mozzarella Würfel",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9e7",
-          "name": "ohne Gorgonzola",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9e8",
-          "name": "ohne Italienischer Hartkäse",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9e9",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
     "6ae7b96ac66f7c80e168c9ea": {
       "id": "6ae7b96ac66f7c80e168c9ea",
       "name": "Bitte folgende Zutat weglassen (Rucola).",
@@ -4121,35 +4204,6 @@
         },
         {
           "id": "6ae7b96ac66f7c80e168c9ef",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168c9f0": {
-      "id": "6ae7b96ac66f7c80e168c9f0",
-      "name": "Bitte folgende Zutat weglassen (Tonno).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168c9f1",
-          "name": "ohne Thunfisch",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9f2",
-          "name": "ohne Edamer gewürfelt",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9f3",
-          "name": "ohne Rote Zwiebeln",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168c9f4",
           "name": "ohne Tomatensauce",
           "price": 0
         }
@@ -4189,46 +4243,31 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168c9fb": {
-      "id": "6ae7b96ac66f7c80e168c9fb",
-      "name": "Bitte folgende Zutat weglassen (Caprese).",
+    "6ae7b96ac66f7c80e168c9f0": {
+      "id": "6ae7b96ac66f7c80e168c9f0",
+      "name": "Bitte folgende Zutat weglassen (Tonno).",
       "min": 0,
       "max": 999,
       "multiple": true,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168c9fc",
-          "name": "ohne Mozzarella Würfel",
+          "id": "6ae7b96ac66f7c80e168c9f1",
+          "name": "ohne Thunfisch",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168c9fd",
-          "name": "ohne Mozzarella Scheiben",
+          "id": "6ae7b96ac66f7c80e168c9f2",
+          "name": "ohne Edamer gewürfelt",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168c9fe",
-          "name": "ohne Basilikum",
+          "id": "6ae7b96ac66f7c80e168c9f3",
+          "name": "ohne Rote Zwiebeln",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168c9ff",
-          "name": "ohne  Kirschtomaten",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca00",
-          "name": "ohne Olivenöl",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca01",
-          "name": "ohne  Pfeffer",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca02",
-          "name": "ohne  Tomatensauce",
+          "id": "6ae7b96ac66f7c80e168c9f4",
+          "name": "ohne Tomatensauce",
           "price": 0
         }
       ]
@@ -4267,31 +4306,75 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168ca09": {
-      "id": "6ae7b96ac66f7c80e168ca09",
-      "name": "Bitte folgende Zutat weglassen (Parmigiana).",
+    "6ae7b96ac66f7c80e168c9ca": {
+      "id": "6ae7b96ac66f7c80e168c9ca",
+      "name": "Bitte folgende Zutat weglassen (Capricciosa).",
       "min": 0,
       "max": 999,
       "multiple": true,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168ca0a",
+          "id": "6ae7b96ac66f7c80e168c9cb",
+          "name": "ohne Hinterschinken",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9cc",
+          "name": "ohne Edamer gewürfelt",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9cd",
+          "name": "ohne Artischocken",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9ce",
+          "name": "ohne Frische Champignons",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9cf",
+          "name": "ohne Oliven schwarz ohne Stein",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9d0",
+          "name": "ohne Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168c9da": {
+      "id": "6ae7b96ac66f7c80e168c9da",
+      "name": "Bitte folgende Zutat weglassen (Nduja Calabrese).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168c9db",
+          "name": "ohne Nduja",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168c9dc",
           "name": "ohne Mozzarella Würfel",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca0b",
-          "name": "ohne Kirschtomaten",
+          "id": "6ae7b96ac66f7c80e168c9dd",
+          "name": "ohne halb getrocknete Kirschtomaten",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca0c",
-          "name": "ohne Tomatensauce",
+          "id": "6ae7b96ac66f7c80e168c9de",
+          "name": "ohne Rucola",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca0d",
-          "name": "Ohne Italienischer Hartkäse",
+          "id": "6ae7b96ac66f7c80e168c9df",
+          "name": "ohne  Tomatensauce",
           "price": 0
         }
       ]
@@ -4325,89 +4408,6 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168ca13": {
-      "id": "6ae7b96ac66f7c80e168ca13",
-      "name": "Bitte folgende Zutat weglassen (Rustica).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168ca14",
-          "name": "ohne Mozzarella Würfel",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca15",
-          "name": "ohne Oliven schwarz ohne Stein",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca16",
-          "name": "ohne Tomate",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca17",
-          "name": "ohne Rote Zwiebeln",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca18",
-          "name": "ohne Oregano",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca19",
-          "name": "ohne scharfes Öl",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca1a",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168ca1b": {
-      "id": "6ae7b96ac66f7c80e168ca1b",
-      "name": "Bitte folgende Zutat weglassen (Vegetariana).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168ca1c",
-          "name": "ohne Mozzarella Würfel",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca1d",
-          "name": "ohne Frische Champignons",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca1e",
-          "name": "ohne Gegrilltes Gemüse",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca1f",
-          "name": "ohne Rucola",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca20",
-          "name": "ohne Knoblauchöl",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca21",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
     "6ae7b96ac66f7c80e168ca22": {
       "id": "6ae7b96ac66f7c80e168ca22",
       "name": "Bitte folgende Zutat weglassen (Funghi Freschi).",
@@ -4428,6 +4428,30 @@
         {
           "id": "6ae7b96ac66f7c80e168ca25",
           "name": "ohne Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168ca2a": {
+      "id": "6ae7b96ac66f7c80e168ca2a",
+      "name": "Bitte folgende Zutat weglassen (Salami).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168ca2b",
+          "name": "ohne Salami",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca2c",
+          "name": "ohne Edamer gewürfelt",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca2d",
+          "name": "ohne  Tomatensauce",
           "price": 0
         }
       ]
@@ -4456,26 +4480,123 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168ca2a": {
-      "id": "6ae7b96ac66f7c80e168ca2a",
-      "name": "Bitte folgende Zutat weglassen (Salami).",
+    "6ae7b96ac66f7c80e168ca46": {
+      "id": "6ae7b96ac66f7c80e168ca46",
+      "name": "Bitte folgende Zutat weglassen  Gnocchi Gamberetti.",
       "min": 0,
       "max": 999,
       "multiple": true,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168ca2b",
-          "name": "ohne Salami",
+          "id": "6ae7b96ac66f7c80e168ca47",
+          "name": "ohne Garnelen",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca2c",
-          "name": "ohne Edamer gewürfelt",
+          "id": "6ae7b96ac66f7c80e168ca48",
+          "name": "ohne Petersilie",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca2d",
-          "name": "ohne  Tomatensauce",
+          "id": "6ae7b96ac66f7c80e168ca49",
+          "name": "ohne scharfes Öl",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca4a",
+          "name": "ohne Pfeffer",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca4b",
+          "name": "ohne Knoblauchöl",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168ca4c": {
+      "id": "6ae7b96ac66f7c80e168ca4c",
+      "name": "Bitte folgende Zutat weglassen (Fusilli Pesto Genovese).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168ca4d",
+          "name": "ohne Italienischer Hartkäse",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca4e",
+          "name": "ohne Basilikum",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168ca54": {
+      "id": "6ae7b96ac66f7c80e168ca54",
+      "name": "Bitte folgende Zutat weglassen (Orecchiette di Manzo al Limone).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168ca55",
+          "name": "ohne Rinderfiletstreifen",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca56",
+          "name": "ohne Paprika",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca57",
+          "name": "ohne Rucola",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca58",
+          "name": "ohne Zwiebeln",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca59",
+          "name": "ohne scharfes Öl",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca5a",
+          "name": "ohne Knoblauchöl",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168ca4f": {
+      "id": "6ae7b96ac66f7c80e168ca4f",
+      "name": "Bitte folgende Zutat weglassen Mezzalune Spinaci.",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168ca50",
+          "name": "ohne Italienischer Hartkäse",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca51",
+          "name": "ohne Zwiebeln",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca52",
+          "name": "ohne Spinat",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca53",
+          "name": "ohne Knoblauchöl",
           "price": 0
         }
       ]
@@ -4538,123 +4659,55 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168ca46": {
-      "id": "6ae7b96ac66f7c80e168ca46",
-      "name": "Bitte folgende Zutat weglassen  Gnocchi Gamberetti.",
+    "6ae7b96ac66f7c80e168ca75": {
+      "id": "6ae7b96ac66f7c80e168ca75",
+      "name": "Bitte folgende Zutat weglassen (Tortelloni Prosciutto e Panna).",
       "min": 0,
       "max": 999,
       "multiple": true,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168ca47",
-          "name": "ohne Garnelen",
+          "id": "6ae7b96ac66f7c80e168ca76",
+          "name": "ohne Hinterschinken gewürfelt",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca48",
+          "id": "6ae7b96ac66f7c80e168ca77",
+          "name": "ohne Italienischer Hartkäse",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca78",
+          "name": "ohne Zwiebeln",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca79",
           "name": "ohne Petersilie",
           "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca49",
-          "name": "ohne scharfes Öl",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca4a",
-          "name": "ohne Pfeffer",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca4b",
-          "name": "ohne Knoblauchöl",
-          "price": 0
         }
       ]
     },
-    "6ae7b96ac66f7c80e168ca4c": {
-      "id": "6ae7b96ac66f7c80e168ca4c",
-      "name": "Bitte folgende Zutat weglassen (Fusilli Pesto Genovese).",
+    "6ae7b96ac66f7c80e168ca68": {
+      "id": "6ae7b96ac66f7c80e168ca68",
+      "name": "Bitte folgende Zutat weglassen Spaghetti Carbonara.",
       "min": 0,
       "max": 999,
       "multiple": true,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168ca4d",
-          "name": "ohne Italienischer Hartkäse",
+          "id": "6ae7b96ac66f7c80e168ca69",
+          "name": "ohne Speck",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca4e",
-          "name": "ohne Basilikum",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168ca4f": {
-      "id": "6ae7b96ac66f7c80e168ca4f",
-      "name": "Bitte folgende Zutat weglassen Mezzalune Spinaci.",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168ca50",
-          "name": "ohne Italienischer Hartkäse",
+          "id": "6ae7b96ac66f7c80e168ca6a",
+          "name": "ohne  Italienischer Hartkäse",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca51",
-          "name": "ohne Zwiebeln",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca52",
-          "name": "ohne Spinat",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca53",
-          "name": "ohne Knoblauchöl",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168ca54": {
-      "id": "6ae7b96ac66f7c80e168ca54",
-      "name": "Bitte folgende Zutat weglassen (Orecchiette di Manzo al Limone).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168ca55",
-          "name": "ohne Rinderfiletstreifen",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca56",
-          "name": "ohne Paprika",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca57",
-          "name": "ohne Rucola",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca58",
-          "name": "ohne Zwiebeln",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca59",
-          "name": "ohne scharfes Öl",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca5a",
-          "name": "ohne Knoblauchöl",
+          "id": "6ae7b96ac66f7c80e168ca6b",
+          "name": "ohne  Petersilie",
           "price": 0
         }
       ]
@@ -4689,69 +4742,6 @@
         {
           "id": "6ae7b96ac66f7c80e168ca60",
           "name": "ohne Italienischer Hartkäse",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168ca61": {
-      "id": "6ae7b96ac66f7c80e168ca61",
-      "name": "Bitte folgende Zutat weglassen (Spaghetti Aglio Olio).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168ca62",
-          "name": "ohne Kirschtomaten",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca63",
-          "name": "ohne  Knoblauch-Croûtons",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca64",
-          "name": "ohne  Olivenöl",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca65",
-          "name": "ohne Petersilie",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca66",
-          "name": "ohne scharfes Öl",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca67",
-          "name": "ohne Knoblauchöl",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168ca68": {
-      "id": "6ae7b96ac66f7c80e168ca68",
-      "name": "Bitte folgende Zutat weglassen Spaghetti Carbonara.",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168ca69",
-          "name": "ohne Speck",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca6a",
-          "name": "ohne  Italienischer Hartkäse",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca6b",
-          "name": "ohne  Petersilie",
           "price": 0
         }
       ]
@@ -4809,89 +4799,41 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168ca75": {
-      "id": "6ae7b96ac66f7c80e168ca75",
-      "name": "Bitte folgende Zutat weglassen (Tortelloni Prosciutto e Panna).",
+    "6ae7b96ac66f7c80e168ca8a": {
+      "id": "6ae7b96ac66f7c80e168ca8a",
+      "name": "Bitte folgende Zutat weglassen (BBQ Chicken 2. Hälfte).",
       "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168ca76",
-          "name": "ohne Hinterschinken gewürfelt",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca77",
-          "name": "ohne Italienischer Hartkäse",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca78",
-          "name": "ohne Zwiebeln",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca79",
-          "name": "ohne Petersilie",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168ca7a": {
-      "id": "6ae7b96ac66f7c80e168ca7a",
-      "name": "Bitte folgende Zutat weglassen (Spaghetti Pomodoro).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168ca7b",
-          "name": "ohne Basilikum",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca7c",
-          "name": "ohne Zwiebeln",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca7d",
-          "name": "ohne Knoblauchöl",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168ca7e": {
-      "id": "6ae7b96ac66f7c80e168ca7e",
-      "name": "Bitte folgende Zutat weglassen (Marinara 2 Hälfte).",
-      "min": 0,
-      "max": 5,
+      "max": 6,
       "multiple": false,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168ca7f",
-          "name": "ohne Meeresfrüchte",
+          "id": "6ae7b96ac66f7c80e168ca8b",
+          "name": "ohne Hähnchenbruststreifen frittiert",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca80",
-          "name": "ohne Edamer gewürfelt",
+          "id": "6ae7b96ac66f7c80e168ca8c",
+          "name": "ohne Mozzarella Würfel",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca81",
-          "name": "ohne Knoblauchöl",
+          "id": "6ae7b96ac66f7c80e168ca8d",
+          "name": "ohne Paprika",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca82",
-          "name": "ohne Petersilie",
+          "id": "6ae7b96ac66f7c80e168ca8e",
+          "name": "ohne Rote Zwiebeln",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca83",
-          "name": "ohne Tomatensauce",
+          "id": "6ae7b96ac66f7c80e168ca8f",
+          "name": "ohne scharfes Öl",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca90",
+          "name": "ohne BBQ-Sauce",
           "price": 0
         }
       ]
@@ -4930,41 +4872,75 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168ca8a": {
-      "id": "6ae7b96ac66f7c80e168ca8a",
-      "name": "Bitte folgende Zutat weglassen (BBQ Chicken 2. Hälfte).",
+    "6ae7b96ac66f7c80e168ca7e": {
+      "id": "6ae7b96ac66f7c80e168ca7e",
+      "name": "Bitte folgende Zutat weglassen (Marinara 2 Hälfte).",
       "min": 0,
-      "max": 6,
+      "max": 5,
       "multiple": false,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168ca8b",
-          "name": "ohne Hähnchenbruststreifen frittiert",
+          "id": "6ae7b96ac66f7c80e168ca7f",
+          "name": "ohne Meeresfrüchte",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca8c",
-          "name": "ohne Mozzarella Würfel",
+          "id": "6ae7b96ac66f7c80e168ca80",
+          "name": "ohne Edamer gewürfelt",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca8d",
-          "name": "ohne Paprika",
+          "id": "6ae7b96ac66f7c80e168ca81",
+          "name": "ohne Knoblauchöl",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca8e",
-          "name": "ohne Rote Zwiebeln",
+          "id": "6ae7b96ac66f7c80e168ca82",
+          "name": "ohne Petersilie",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca8f",
+          "id": "6ae7b96ac66f7c80e168ca83",
+          "name": "ohne Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168ca61": {
+      "id": "6ae7b96ac66f7c80e168ca61",
+      "name": "Bitte folgende Zutat weglassen (Spaghetti Aglio Olio).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168ca62",
+          "name": "ohne Kirschtomaten",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca63",
+          "name": "ohne  Knoblauch-Croûtons",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca64",
+          "name": "ohne  Olivenöl",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca65",
+          "name": "ohne Petersilie",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca66",
           "name": "ohne scharfes Öl",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca90",
-          "name": "ohne BBQ-Sauce",
+          "id": "6ae7b96ac66f7c80e168ca67",
+          "name": "ohne Knoblauchöl",
           "price": 0
         }
       ]
@@ -5008,156 +4984,49 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168ca98": {
-      "id": "6ae7b96ac66f7c80e168ca98",
-      "name": "Bitte folgende Zutat weglassen (Prosciutto Crudo 2. Hälfte).",
+    "6ae7b96ac66f7c80e168ca7a": {
+      "id": "6ae7b96ac66f7c80e168ca7a",
+      "name": "Bitte folgende Zutat weglassen (Spaghetti Pomodoro).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168ca7b",
+          "name": "ohne Basilikum",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca7c",
+          "name": "ohne Zwiebeln",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca7d",
+          "name": "ohne Knoblauchöl",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168cac4": {
+      "id": "6ae7b96ac66f7c80e168cac4",
+      "name": "Bitte folgende Zutat weglassen (Prosciutto 2. Hälfte).",
       "min": 0,
       "max": 3,
       "multiple": false,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168ca99",
-          "name": "ohne Prosciutto Crudo",
+          "id": "6ae7b96ac66f7c80e168cac5",
+          "name": "ohne Hinterschinken",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168ca9a",
-          "name": "ohne Mozzarella Würfel",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca9b",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168ca9c": {
-      "id": "6ae7b96ac66f7c80e168ca9c",
-      "name": "Bitte folgende Zutat weglassen (Quattro Formaggi 2. Hälfte).",
-      "min": 0,
-      "max": 5,
-      "multiple": false,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168ca9d",
-          "name": "ohne Edamer",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca9e",
-          "name": "ohne Mozzarella Würfel",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168ca9f",
-          "name": "ohne Gorgonzola",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caa0",
-          "name": "ohne Italienischer Hartkäse",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caa1",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168caa2": {
-      "id": "6ae7b96ac66f7c80e168caa2",
-      "name": "Bitte folgende Zutat weglassen (Rucola 2. Hälfte).",
-      "min": 0,
-      "max": 5,
-      "multiple": false,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168caa3",
-          "name": "ohne Mozzarella Würfel",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caa4",
-          "name": "ohne Italienischer Hartkäse",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caa5",
-          "name": "ohne Rucola",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caa6",
-          "name": "ohne Knoblauchöl",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caa7",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168caa8": {
-      "id": "6ae7b96ac66f7c80e168caa8",
-      "name": "Bitte folgende Zutat weglassen (Tonno 2. Hälfte).",
-      "min": 0,
-      "max": 4,
-      "multiple": false,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168caa9",
-          "name": "ohne Thunfisch",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caaa",
+          "id": "6ae7b96ac66f7c80e168cac6",
           "name": "ohne Edamer gewürfelt",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168caab",
-          "name": "ohne Rote Zwiebeln",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caac",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168caad": {
-      "id": "6ae7b96ac66f7c80e168caad",
-      "name": "Bitte folgende Zutat weglassen (Salsiccia Piccante 2. Hälfte).",
-      "min": 0,
-      "max": 5,
-      "multiple": false,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168caae",
-          "name": "ohne Salsiccia piccante",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caaf",
-          "name": "ohne Mozzarella Würfel",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cab0",
-          "name": "ohne Kirschtomaten",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cab1",
-          "name": "ohne scharfes Öl",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cab2",
+          "id": "6ae7b96ac66f7c80e168cac7",
           "name": "ohne Tomatensauce",
           "price": 0
         }
@@ -5207,78 +5076,25 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168cabb": {
-      "id": "6ae7b96ac66f7c80e168cabb",
-      "name": "Bitte folgende Zutat weglassen (Hawaii 2. Hälfte).",
-      "min": 0,
-      "max": 4,
-      "multiple": false,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168cabc",
-          "name": "ohne Hinterschinken",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cabd",
-          "name": "ohne Edamer gewürfelt",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cabe",
-          "name": "ohne Ananas",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cabf",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168cac0": {
-      "id": "6ae7b96ac66f7c80e168cac0",
-      "name": "Bitte folgende Zutat weglassen (Parmigiana 2. Hälfte).",
-      "min": 0,
-      "max": 4,
-      "multiple": false,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168cac1",
-          "name": "ohne Mozzarella Würfel",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cac2",
-          "name": "ohne Kirschtomaten",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cac3",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168cac4": {
-      "id": "6ae7b96ac66f7c80e168cac4",
-      "name": "Bitte folgende Zutat weglassen (Prosciutto 2. Hälfte).",
+    "6ae7b96ac66f7c80e168ca98": {
+      "id": "6ae7b96ac66f7c80e168ca98",
+      "name": "Bitte folgende Zutat weglassen (Prosciutto Crudo 2. Hälfte).",
       "min": 0,
       "max": 3,
       "multiple": false,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168cac5",
-          "name": "ohne Hinterschinken",
+          "id": "6ae7b96ac66f7c80e168ca99",
+          "name": "ohne Prosciutto Crudo",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168cac6",
-          "name": "ohne Edamer gewürfelt",
+          "id": "6ae7b96ac66f7c80e168ca9a",
+          "name": "ohne Mozzarella Würfel",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168cac7",
+          "id": "6ae7b96ac66f7c80e168ca9b",
           "name": "ohne Tomatensauce",
           "price": 0
         }
@@ -5308,6 +5124,190 @@
         },
         {
           "id": "6ae7b96ac66f7c80e168cacc",
+          "name": "ohne Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168caa8": {
+      "id": "6ae7b96ac66f7c80e168caa8",
+      "name": "Bitte folgende Zutat weglassen (Tonno 2. Hälfte).",
+      "min": 0,
+      "max": 4,
+      "multiple": false,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168caa9",
+          "name": "ohne Thunfisch",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caaa",
+          "name": "ohne Edamer gewürfelt",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caab",
+          "name": "ohne Rote Zwiebeln",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caac",
+          "name": "ohne Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168cac0": {
+      "id": "6ae7b96ac66f7c80e168cac0",
+      "name": "Bitte folgende Zutat weglassen (Parmigiana 2. Hälfte).",
+      "min": 0,
+      "max": 4,
+      "multiple": false,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168cac1",
+          "name": "ohne Mozzarella Würfel",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cac2",
+          "name": "ohne Kirschtomaten",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cac3",
+          "name": "ohne Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168ca9c": {
+      "id": "6ae7b96ac66f7c80e168ca9c",
+      "name": "Bitte folgende Zutat weglassen (Quattro Formaggi 2. Hälfte).",
+      "min": 0,
+      "max": 5,
+      "multiple": false,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168ca9d",
+          "name": "ohne Edamer",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca9e",
+          "name": "ohne Mozzarella Würfel",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168ca9f",
+          "name": "ohne Gorgonzola",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caa0",
+          "name": "ohne Italienischer Hartkäse",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caa1",
+          "name": "ohne Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168cabb": {
+      "id": "6ae7b96ac66f7c80e168cabb",
+      "name": "Bitte folgende Zutat weglassen (Hawaii 2. Hälfte).",
+      "min": 0,
+      "max": 4,
+      "multiple": false,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168cabc",
+          "name": "ohne Hinterschinken",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cabd",
+          "name": "ohne Edamer gewürfelt",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cabe",
+          "name": "ohne Ananas",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cabf",
+          "name": "ohne Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168caad": {
+      "id": "6ae7b96ac66f7c80e168caad",
+      "name": "Bitte folgende Zutat weglassen (Salsiccia Piccante 2. Hälfte).",
+      "min": 0,
+      "max": 5,
+      "multiple": false,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168caae",
+          "name": "ohne Salsiccia piccante",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caaf",
+          "name": "ohne Mozzarella Würfel",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cab0",
+          "name": "ohne Kirschtomaten",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cab1",
+          "name": "ohne scharfes Öl",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cab2",
+          "name": "ohne Tomatensauce",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168caa2": {
+      "id": "6ae7b96ac66f7c80e168caa2",
+      "name": "Bitte folgende Zutat weglassen (Rucola 2. Hälfte).",
+      "min": 0,
+      "max": 5,
+      "multiple": false,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168caa3",
+          "name": "ohne Mozzarella Würfel",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caa4",
+          "name": "ohne Italienischer Hartkäse",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caa5",
+          "name": "ohne Rucola",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caa6",
+          "name": "ohne Knoblauchöl",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caa7",
           "name": "ohne Tomatensauce",
           "price": 0
         }
@@ -5352,31 +5352,51 @@
         }
       ]
     },
-    "6ae7b96ac66f7c80e168cad4": {
-      "id": "6ae7b96ac66f7c80e168cad4",
-      "name": "Bitte folgende Zutat weglassen (Caesare e Pollo).",
+    "6ae7b96ac66f7c80e168caeb": {
+      "id": "6ae7b96ac66f7c80e168caeb",
+      "name": "Bitte folgende Zutat weglassen (Forza 2. Hälfte).",
       "min": 0,
-      "max": 999,
-      "multiple": true,
+      "max": 8,
+      "multiple": false,
       "options": [
         {
-          "id": "6ae7b96ac66f7c80e168cad5",
-          "name": "ohne  Hähnchenbruststreifen frittiert",
+          "id": "6ae7b96ac66f7c80e168caec",
+          "name": "ohne Veganer Pizzaschmelz",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168cad6",
-          "name": "ohne Mozzarella Würfel",
+          "id": "6ae7b96ac66f7c80e168caed",
+          "name": "ohne Veganes Hähnchen",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168cad7",
-          "name": "ohne  Italienischer Hartkäse",
+          "id": "6ae7b96ac66f7c80e168caee",
+          "name": "ohne Paprika",
           "price": 0
         },
         {
-          "id": "6ae7b96ac66f7c80e168cad8",
-          "name": "ohne Caesare-Dressing",
+          "id": "6ae7b96ac66f7c80e168caef",
+          "name": "ohne Spinat",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caf0",
+          "name": "ohne Rote Zwiebeln",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caf1",
+          "name": "ohne Knoblauchöl",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caf2",
+          "name": "ohne Pfeffer",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caf3",
+          "name": "ohne Tomatensauce",
           "price": 0
         }
       ]
@@ -5458,6 +5478,69 @@
         }
       ]
     },
+    "6ae7b96ac66f7c80e168cafb": {
+      "id": "6ae7b96ac66f7c80e168cafb",
+      "name": "Bitte folgende Zutat weglassen (Insalata Caprese).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168cafc",
+          "name": "ohne Burrata",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cafd",
+          "name": "ohne Basilikum",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cafe",
+          "name": "ohne Kirschtomaten",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168caff",
+          "name": "ohne Olivenöl",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cb00",
+          "name": "ohne Pfeffer",
+          "price": 0
+        }
+      ]
+    },
+    "6ae7b96ac66f7c80e168cad4": {
+      "id": "6ae7b96ac66f7c80e168cad4",
+      "name": "Bitte folgende Zutat weglassen (Caesare e Pollo).",
+      "min": 0,
+      "max": 999,
+      "multiple": true,
+      "options": [
+        {
+          "id": "6ae7b96ac66f7c80e168cad5",
+          "name": "ohne  Hähnchenbruststreifen frittiert",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cad6",
+          "name": "ohne Mozzarella Würfel",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cad7",
+          "name": "ohne  Italienischer Hartkäse",
+          "price": 0
+        },
+        {
+          "id": "6ae7b96ac66f7c80e168cad8",
+          "name": "ohne Caesare-Dressing",
+          "price": 0
+        }
+      ]
+    },
     "6ae7b96ac66f7c80e168cae6": {
       "id": "6ae7b96ac66f7c80e168cae6",
       "name": "Bitte folgende Zutat weglassen (Margherita 2. Hälfte).",
@@ -5482,55 +5565,6 @@
         },
         {
           "id": "6ae7b96ac66f7c80e168caea",
-          "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168caeb": {
-      "id": "6ae7b96ac66f7c80e168caeb",
-      "name": "Bitte folgende Zutat weglassen (Forza 2. Hälfte).",
-      "min": 0,
-      "max": 8,
-      "multiple": false,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168caec",
-          "name": "ohne Veganer Pizzaschmelz",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caed",
-          "name": "ohne Veganes Hähnchen",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caee",
-          "name": "ohne Paprika",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caef",
-          "name": "ohne Spinat",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caf0",
-          "name": "ohne Rote Zwiebeln",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caf1",
-          "name": "ohne Knoblauchöl",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caf2",
-          "name": "ohne Pfeffer",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caf3",
           "name": "ohne Tomatensauce",
           "price": 0
         }
@@ -5571,40 +5605,6 @@
         {
           "id": "6ae7b96ac66f7c80e168cafa",
           "name": "ohne Tomatensauce",
-          "price": 0
-        }
-      ]
-    },
-    "6ae7b96ac66f7c80e168cafb": {
-      "id": "6ae7b96ac66f7c80e168cafb",
-      "name": "Bitte folgende Zutat weglassen (Insalata Caprese).",
-      "min": 0,
-      "max": 999,
-      "multiple": true,
-      "options": [
-        {
-          "id": "6ae7b96ac66f7c80e168cafc",
-          "name": "ohne Burrata",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cafd",
-          "name": "ohne Basilikum",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cafe",
-          "name": "ohne Kirschtomaten",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168caff",
-          "name": "ohne Olivenöl",
-          "price": 0
-        },
-        {
-          "id": "6ae7b96ac66f7c80e168cb00",
-          "name": "ohne Pfeffer",
           "price": 0
         }
       ]
@@ -6530,7 +6530,7 @@
         {
           "id": "6ae7b96dc66f7c80e168ccc3",
           "name": "Hähnchenbruststreifen frittiert",
-          "price": 4
+          "price": 4.5
         },
         {
           "id": "6ae7b96dc66f7c80e168ccc5",
@@ -6570,7 +6570,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cccd",
           "name": "Thunfisch",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96dc66f7c80e168ccce",
@@ -6595,7 +6595,7 @@
         {
           "id": "6ae7b96dc66f7c80e168ccd3",
           "name": "Ananas",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96dc66f7c80e168ccd4",
@@ -6665,7 +6665,7 @@
         {
           "id": "6ae7b96dc66f7c80e168ccf1",
           "name": "Mini Büffel Mozzarella",
-          "price": 3.5
+          "price": 4
         },
         {
           "id": "6ae7b96dc66f7c80e168ccf2",
@@ -6694,7 +6694,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cb2b",
           "name": "Hähnchenbruststreifen frittiert",
-          "price": 4
+          "price": 4.5
         },
         {
           "id": "6ae7b96bc66f7c80e168cb2d",
@@ -6734,7 +6734,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cb35",
           "name": "Thunfisch",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96bc66f7c80e168cb36",
@@ -6769,7 +6769,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cb3c",
           "name": "Ananas",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96bc66f7c80e168cb3d",
@@ -6829,12 +6829,12 @@
         {
           "id": "6ae7b96bc66f7c80e168cb49",
           "name": "Rinderfiletstreifen",
-          "price": 6.5
+          "price": 7
         },
         {
           "id": "6ae7b96bc66f7c80e168cb4a",
           "name": "Garnelen",
-          "price": 5
+          "price": 5.5
         },
         {
           "id": "6ae7b96bc66f7c80e168cb4b",
@@ -6894,7 +6894,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cb56",
           "name": "Rinderfiletstreifen",
-          "price": 6.5
+          "price": 7
         },
         {
           "id": "6ae7b96bc66f7c80e168cb57",
@@ -6999,7 +6999,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cb6b",
           "name": "Mini Büffel Mozzarella",
-          "price": 3.5
+          "price": 4
         },
         {
           "id": "6ae7b96bc66f7c80e168cb6c",
@@ -7023,7 +7023,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cba0",
           "name": "Hähnchenbruststreifen frittiert",
-          "price": 4
+          "price": 4.5
         },
         {
           "id": "6ae7b96bc66f7c80e168cba2",
@@ -7063,7 +7063,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cbaa",
           "name": "Thunfisch",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96bc66f7c80e168cbab",
@@ -7098,7 +7098,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cbb1",
           "name": "Ananas",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96bc66f7c80e168cbb2",
@@ -7218,7 +7218,7 @@
         {
           "id": "6ae7b96bc66f7c80e168cbca",
           "name": "Mini Büffel Mozzarella",
-          "price": 3.5
+          "price": 4
         },
         {
           "id": "6ae7b96bc66f7c80e168cbcb",
@@ -7242,7 +7242,7 @@
         {
           "id": "6ae7b96ec66f7c80e168cd9e",
           "name": "1/2 Margherita",
-          "price": 11.5
+          "price": 11.95
         },
         {
           "id": "6ae7b96ec66f7c80e168cd9f",
@@ -7257,22 +7257,22 @@
         {
           "id": "6ae7b96ec66f7c80e168cda1",
           "name": "1/2 Rustica",
-          "price": 15.95
+          "price": 16.95
         },
         {
           "id": "6ae7b96ec66f7c80e168cda2",
           "name": "1/2 Vegetariana",
-          "price": 16.5
+          "price": 16.95
         },
         {
           "id": "6ae7b96ec66f7c80e168cda3",
           "name": "1/2 Salami",
-          "price": 14.95
+          "price": 15.5
         },
         {
           "id": "6ae7b96ec66f7c80e168cda4",
           "name": "1/2 Prosciutto e Funghi",
-          "price": 15.95
+          "price": 16.5
         },
         {
           "id": "6ae7b96ec66f7c80e168cda5",
@@ -7302,7 +7302,7 @@
         {
           "id": "6ae7b96ec66f7c80e168cdab",
           "name": "1/2 Gamberetti",
-          "price": 17.5
+          "price": 17.95
         },
         {
           "id": "6ae7b96ec66f7c80e168cdac",
@@ -7317,17 +7317,17 @@
         {
           "id": "6ae7b96ec66f7c80e168cdae",
           "name": "1/2 Prosciutto Crudo",
-          "price": 17.5
+          "price": 17.95
         },
         {
           "id": "6ae7b96ec66f7c80e168cdaf",
           "name": "1/2 Quattro Formaggi",
-          "price": 16.95
+          "price": 17.5
         },
         {
           "id": "6ae7b96ec66f7c80e168cdb0",
           "name": "1/2 Rucola",
-          "price": 15.95
+          "price": 16.5
         },
         {
           "id": "6ae7b96ec66f7c80e168cdb1",
@@ -7337,7 +7337,7 @@
         {
           "id": "6ae7b96ec66f7c80e168cdb2",
           "name": "1/2 Salsiccia Piccante",
-          "price": 16.5
+          "price": 16.95
         },
         {
           "id": "6ae7b96ec66f7c80e168cdb3",
@@ -7347,17 +7347,17 @@
         {
           "id": "6ae7b96ec66f7c80e168cdb4",
           "name": "1/2 Hawaii",
-          "price": 15.95
+          "price": 16.5
         },
         {
           "id": "6ae7b96ec66f7c80e168cdb5",
           "name": "1/2 Prosciutto e Funghi",
-          "price": 15.95
+          "price": 16.5
         },
         {
           "id": "6ae7b96ec66f7c80e168cdb6",
           "name": "1/2 Prosciutto",
-          "price": 14.95
+          "price": 15.5
         }
       ]
     },
@@ -7893,7 +7893,7 @@
         {
           "id": "6ae7b96dc66f7c80e168ccf6",
           "name": "Hähnchenbruststreifen frittiert",
-          "price": 4
+          "price": 4.5
         },
         {
           "id": "6ae7b96dc66f7c80e168ccf8",
@@ -7933,7 +7933,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cd00",
           "name": "Thunfisch",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96dc66f7c80e168cd01",
@@ -7958,7 +7958,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cd06",
           "name": "Ananas",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96dc66f7c80e168cd07",
@@ -8023,7 +8023,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cd24",
           "name": "Mini Büffel Mozzarella",
-          "price": 3.5
+          "price": 4
         },
         {
           "id": "6ae7b96dc66f7c80e168cd25",
@@ -8271,7 +8271,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cd29",
           "name": "Hähnchenbruststreifen frittiert",
-          "price": 4
+          "price": 4.5
         },
         {
           "id": "6ae7b96dc66f7c80e168cd2b",
@@ -8311,7 +8311,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cd33",
           "name": "Thunfisch",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96dc66f7c80e168cd34",
@@ -8336,7 +8336,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cd39",
           "name": "Ananas",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96dc66f7c80e168cd3a",
@@ -8401,7 +8401,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cd57",
           "name": "Mini Büffel Mozzarella",
-          "price": 3.5
+          "price": 4
         },
         {
           "id": "6ae7b96dc66f7c80e168cd58",
@@ -8649,7 +8649,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cd5c",
           "name": "Hähnchenbruststreifen frittiert",
-          "price": 4
+          "price": 4.5
         },
         {
           "id": "6ae7b96dc66f7c80e168cd5e",
@@ -8689,7 +8689,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cd66",
           "name": "Thunfisch",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96dc66f7c80e168cd67",
@@ -8714,7 +8714,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cd6c",
           "name": "Ananas",
-          "price": 2
+          "price": 2.5
         },
         {
           "id": "6ae7b96dc66f7c80e168cd6d",
@@ -8779,7 +8779,7 @@
         {
           "id": "6ae7b96dc66f7c80e168cd8a",
           "name": "Mini Büffel Mozzarella",
-          "price": 3.5
+          "price": 4
         },
         {
           "id": "6ae7b96dc66f7c80e168cd8b",
@@ -8828,5 +8828,5 @@
       ]
     }
   },
-  "checkedAt": "2026-12-14T21:01:35.742Z"
+  "checkedAt": "2026-12-16T00:28:08.265Z"
 }
